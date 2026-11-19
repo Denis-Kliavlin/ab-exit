@@ -34,6 +34,7 @@ Most people have no coherent views (Converse's non-attitudes, 040ao §1) and ado
 
 **Residual.** None.
 
+**Addendum of 19 November 2026 — three gaps between opinion and action.** Survey researchers put the same thing from the other side (from an analysis of a public interview with a researcher of Russian public opinion, 19 November 2026): a belief, first, does not always exist; second, if it exists, it is not necessarily deep and may change; third, even a stable one does not necessarily lead to action. And between discontent and action stands one more step — the attribution of responsibility: who exactly is to blame for what is happening to me, and whether a person is able to connect the dots when a television stands between him and the dots. The protocol does not try to cross all three gaps for the voter. It changes who remains on the last step: a hall that gave up the certain today for the deferred connects the dots more accurately than the hall's average, and its attribution — tariff or barrel — is visible in the result, not in a poll.
 ## 3. The vote expresses a tribe; paying for exit does not change identity; the most tribal will stay, and the protocol purifies tribalism
 
 **Argument.** If people vote by identity, those who refuse the money are the hardest partisans, and the electorate becomes purer by tribe, not by mind.

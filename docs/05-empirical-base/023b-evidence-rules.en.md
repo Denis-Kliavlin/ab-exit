@@ -96,6 +96,7 @@ The last row is the easiest trap: somebody's absence from a list of names given 
 
 **The rule's own boundary.** It does not mean a survey is always useless. In a jurisdiction where an answer costs nothing, a survey is an ordinary measurement with its own known biases. The rule switches on where the respondent has reason to be afraid and switches off where he has none; applying it to all surveys indiscriminately is the same substitution as using their results without correction.
 
+**The boundary from the other side (added 19 November 2026).** The fear rule says where a survey is not a measurement; it does not say that hidden opinions are many. List experiments — where the respondent is asked to name only the number of statements he agrees with, not the statements themselves — give in Russia a share of those concealing their attitude to the war of about 4–12 %, depending on the period and the team (from an analysis of a public interview with a researcher of Russian public opinion, 19 November 2026). That is not zero, but neither is it "the whole country is silent". For the rule this is a convenient boundary: it needs no hidden opposition, shallow support is enough — the kind that holds while it costs nothing. Kuran explains why a survey is not a measurement; the list experiment shows that the hidden layer is small; the counter of takers gives what neither has — a measurement with a price.
 ## 23b.4. How the three rules work together
 
 The order in which they apply to any claim:
