@@ -6,7 +6,7 @@
 
 ---
 
-*How to read. The public analysis of Milei's failure says: primitive recipes are contraindicated for a complex economy. This is true, and the chapter accepts it whole. The architect's move takes the step the analysis did not: if the recipes are produced by the hall, then the current electoral system itself is contraindicated for a complex economy. The chapter tests the syllogism, corrects three words in it, sets out a proof by contradiction for the supporter of "complex policy", and answers the blow that follows: "AB-EXIT is a primitive recipe too".*
+*How to read. The public analysis of Milei's failure says: primitive recipes are contraindicated for a complex economy. This is true, and the chapter accepts it whole. The architect's move takes the step the analysis did not: if the recipes are produced by the hall, then the current electoral system itself is contraindicated for a complex economy. The chapter tests the syllogism, corrects three words in it, sets out a proof by contradiction for the supporter of "complex policy", and answers the blow that follows: "AB-EXIT is a primitive recipe too". §9–10 — what the rule gives a president with no prospect of a second term: the architect's moves on the carrier in an all-or-nothing position and on a state pilot in one province.*
 
 ## 1. What happened
 
@@ -98,9 +98,76 @@ What follows.
 
 **Remainder.** The attack "he buys abstention" does not disappear, but its audience is the opponent, not the recipient. The cost is real; it must be compared not with zero but with today's opaque handouts. The Peronists will call the rule "Milei's law" — the answer is in item 5: the rule does not belong to its carrier and can be repealed only by all.
 
+## 10. What the rule gives a president with no prospect of a second term
+
+**The architect's question (28 November 2026):** the whole logic of what AB-EXIT can give a president with no prospect of a second term — and why the rule raises his chance. Argentina here is a case; the logic carries over to any incumbent in an all-or-nothing position (§9).
+
+### 10.1. The starting position
+
+Without the rule Milei's chance of a second term is 35–45 % (§8). The usual moves of a cornered incumbent — handouts before the election, the printing press, an external enemy — hit his brand and do not change the composition of the hall (§9). The rule is the only move with neither drawback.
+
+### 10.2. Five mechanisms through which the chance grows
+
+1. **The agenda and a fork for the rival.** A non-binding consultation before the election shifts the campaign's subject from "recession" to "money or the vote". The rival chooses between two losses: to oppose is to oppose money for his own voters; to support is to hand victory to the president's initiative.
+2. **Two "yes" groups.** The future takers come to the consultation for the money and the future stayers for the doubled vote ([1g](../01-introduction/001g-objections-index.md)). Analogues, not a measurement: Alaska 1999 — 83 % for keeping the dividend; the Beagle consultation of 1984 — 82.6 % "yes". Expected "yes" — 65–80 %.
+3. **The composition of the hall — if the rule already applies at the election.** People take the payment themselves, and more often the groups where the president is weakest: pensioners and the budget-dependent ([040bi §2](../06-critique-arsenal/040bi-q-demography-blocks-change.md)); the young and the working stay — his base. The shift is set not by the size of the money but by how far the takers differ from the average (the architect's move, §9).
+4. **The visibility of the pilot.** A state pilot in a province gives, before the election, the line "here so many took, the remaining vote weighs so much" — the line referendums are won with ([040bt §8](../06-critique-arsenal/040bt-show-me-the-pilot.md)); neighbours see that the money arrived ([034](../07-manifesto/034-state-as-corporation.md): "the neighbour gets 900").
+5. **Irreversibility — a value beyond a second term.** Even if the president loses, the rule remains: it can be repealed only by a referendum of all, and on repeal the takers lose money and the stayers lose their share ([048m art. 14](../08-implementation/048m-charter.md)). The reforms get a hall that can wait for the income phase ([059o §4b](../10-usa/059o-ship-turning-every-700-days.md)), and the pendulum that would sweep them away in a day loses its fuel ([059b §6](../10-usa/059b-musk-milei-doge.md)).
+
+### 10.3. The arithmetic of the hall's composition
+
+The base is the midpoint of the November runoff polls: Kicillof 54, Milei 46. t is the share of takers, s the share of the rival's supporters among the takers.
+
+| t | s | The president in the runoff | Shift |
+|---|---|---|---|
+| 40 % | 55 % | 46.7 | +0.7 |
+| 40 % | 60 % | 50.0 | +4 |
+| 40 % | 65 % | 53.3 | +7 |
+| 50 % | 55 % | 47.0 | +1 |
+| 50 % | 60 % | 52.0 | +6 |
+| 50 % | 65 % | 57.0 | +11 |
+
+By the yardstick "desirable for 40–50 %" t = 40–50 %; pensioners and the dependent move s towards 60–65 %. Realistically — +4…+11 points. This is a consequence of the hall's composition; only t and s themselves are unknown — the same one number ([1d](../01-introduction/001d-exact-answers.md)).
+
+### 10.4. The president's route
+
+1. **A decree for a non-binding consultation** on the rule for the whole country — a decree signed by all ministers, without Congress (art. 40 of the constitution; Law 25.432, arts. 6–7). The current text of the law forbids combining the consultation with an election (art. 14) — so, a separate date.
+2. **A law of Congress** following the consultation — a binding consultation or a direct law. Against a clear "yes", deputies would have to vote, before their own elections, against money for their own voters ([048n](../08-implementation/048n-underdog-questions.md): barriers are not symmetrical).
+3. **Payment through ANSES**, which already pays benefits to millions every month.
+4. **A state pilot in a province** — in parallel, by the province's own law.
+
+### 10.5. The state pilot — the architect's move
+
+"Milei can put AB-EXIT forward as a project for the whole country, but plan a large state pilot in one province and test AB-EXIT that way".
+
+- **Law.** Provinces establish their own institutions and elect their governors without the intervention of the centre (constitution, art. 122); municipalities are autonomous (art. 123), and the city of Buenos Aires has its own status (art. 129). So the pilot is introduced by the province itself — for its own elections, by its own law or its own consultation — and paid from its own median and its own budget ([048k](../08-implementation/048k-charter-inventory.md), decision 10). The centre proposes, provides the ANSES infrastructure and negotiates with the governor.
+- **Date.** Provinces often vote separately from national elections. If the pilot province elects its governor in April–August 2027, the measured number appears before the presidential election and is published every day of the window ([048m art. 10](../08-implementation/048m-charter.md)).
+- **Who.** The carrier doctrine works one level down too: the best pilot province is one whose governor is himself in an all-or-nothing position; he needs the pilot for his own election.
+- **How many.** One province is not the country ([023b](../05-empirical-base/023b-evidence-rules.md), the adjacency rule): the share of takers depends on the median and on poverty. Two contrasting provinces — a rich one and a poor one — give two points on the curve instead of one.
+- **What it gives.** It removes the objection "there was no pilot" ([1g](../01-introduction/001g-objections-index.md)); it measures the sowing rate — the share of takers at a given percentage ([040bt §8](../06-critique-arsenal/040bt-show-me-the-pilot.md)) — so the national size is set by fact; it is cheap and reversible.
+
+### 10.6. Three options by timing
+
+The assistant's estimates, not a measurement 🟡.
+
+| Option | What happens | The president's chance of winning | Chance of making it in time |
+|---|---|---|---|
+| A | the national rule already at the October 2027 election, without a pilot | 65–85 % | 30–45 %: a law of Congress in 3–4 months |
+| B | the consultation and a provincial pilot in spring–summer 2027, the national rule from 2029 | 50–65 % | 50–65 %: an allied province with a separate election date is needed |
+| C | a pilot in a province that votes early (April–June), then the national rule in October with the size tested by the pilot | close to A, but with a measurement | 20–35 %: the tightest schedule |
+
+B is the most reliable, C the strongest if time allows. Without the rule — 35–45 %.
+
+### 10.7. What remains
+
+- **The attack "he buys abstention"** remains, but its audience is the opponent, not the recipient of the money (§9).
+- **Congress's timing** is the only step outside the president's hands; the consultation result presses on it but does not guarantee it.
+- **The ban on combining a consultation with an election** (art. 14) — under the current text of the law; repeal bills have been tabled.
+- **Federal money in provincial elections** the opponents will call buying the province; so under the charter the province pays itself.
+- **The rule does not belong to its carrier.** The Peronists will call it "Milei's law"; it can still be repealed only by all. For the president this is a minus in rhetoric and a plus in the main thing: the reforms outlive his term.
 ## Weak point
 
-The facts (33 %, above 60 %, recession, plant closures) follow one public analysis and are not checked against INDEC data and polls. The exchange-rate thesis is one-sided: the fall of inflation from triple digits to 33 % is a real result, and the chapter does not devalue it. The three corrections to the syllogism are the assistant's, accepted by the architect. The West Germany and EU counterexample rests on 059o §6; there is no separate analysis of Erhard's history in the repository. The forecast is an estimate. 🟡
+The facts (33 %, above 60 %, recession, plant closures) follow one public analysis and are not checked against INDEC data and polls. The exchange-rate thesis is one-sided: the fall of inflation from triple digits to 33 % is a real result, and the chapter does not devalue it. The three corrections to the syllogism are the assistant's, accepted by the architect. The West Germany and EU counterexample rests on 059o §6; there is no separate analysis of Erhard's history in the repository. The forecast is an estimate. The estimates in §10 are the assistant's, made after the architect's moves; the size of the shift depends on the share of takers and on how far they differ from the average — the one unknown number. 🟡
 
 ---
 

@@ -113,6 +113,7 @@ Accepted, with a clarification of the pilot's role, which is the answer to every
 
 **Where the protocol stands.** The seed is tested part by part; the closest whole analogue has worked for half a century; the phenomenon was observed at the scale of a country in September 2026. Not one objection about the soil survived a check of the property it rested on: no "better place," no divisibility, no stigma stronger than benefits, no payer asymmetry, no eternal fence. Two numbers remain that cannot be derived: the seeding rate (p and the share of takers at it) and the date on which sowing is allowed. The first is measured by a test strip the size of a courtyard (048l); the second is decided by the people who built the fence.
 
+*Addendum of 28 November 2026.* The architect's move on a state pilot: the president puts the rule forward for the whole country and tests it with a large pilot in one province — a measurement before the election and the line referendums are won with, but now from the state ([057i §10.5](../09-other-countries/057i-argentina.md)).
 ## Summary
 
 | What they will say | What to answer |
