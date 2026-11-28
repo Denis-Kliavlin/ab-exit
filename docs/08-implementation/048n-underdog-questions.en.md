@@ -301,6 +301,7 @@ What follows. The mechanism "forbidden, but it will have to be" is real, and it 
 
 **An endorsement goes to zero in a day (9 November 2026).** An observation from the analysis of the results of 3 November 2026: before the election a career in the party came with the leader's support, the next day with its absence ([059p §4](../10-usa/059p-third-force-demand.md)). For the underdog this means: what you do not have and will not be given — someone else's endorsement — is worth exactly what the endorser is worth on counting day. The rule gives what an endorser neither issues nor withdraws: a question with a sum put to the voter directly, and a measurement by district.
 
+*Addendum of 28 November 2026.* The row "+1–3 points" in the forecast table above concerns an underdog's new voters at an election without the rule; it does not carry over to the referendum or to a sitting president. The architect's move: a carrier with power in an all-or-nothing position is stronger than an underdog — he has both the need and the means ([057i §9](../09-other-countries/057i-argentina.md)).
 ## What the protocol does not propose
 
 The AI adviser in the architect's experiment added four things of its own. They are not in the repository, and they should not be done.
