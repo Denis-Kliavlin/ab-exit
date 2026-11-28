@@ -76,7 +76,7 @@ The rule belongs to neither of the two "primitives": it cuts nothing and confisc
 
 ## 8. A forecast with a check date 🟡
 
-October 2027, Argentina's general election. The assistant's estimate, not a measurement: the probability that Milei's camp loses the presidential election — 65–75 %; if it loses, the new government will repeal or freeze a significant part of the reforms in its first year — 60–70 %. Basis: disapproval above 60 % eleven months before the election, recession, the regional wave (Chile, Brazil). Check — by the election results and the new government's first year.
+October 2027, Argentina's general election. The assistant's estimate, not a measurement: the probability that Milei's camp loses the presidential election — 55–65 %; if it loses, the new government will repeal or freeze a significant part of the reforms in its first year — 60–70 %. Basis: disapproval above 60 %, recession, the regional wave (Chile, Brazil). Against: in the November 2026 polls Milei is first in the first round in five of six, and a prediction market on 16 October 2026 gave him about 50 %; for: in the runoff the governor of Buenos Aires province, Axel Kicillof, leads in six of eight. Candidacies have not been formally filed. Check — by the election results and the new government's first year.
 
 ## Weak point
 
