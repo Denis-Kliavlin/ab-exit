@@ -1,0 +1,87 @@
+# 🇦🇷 Argentina, November 2026: Three Years of the Chainsaw and a Century of the Pendulum — the Primitive Recipe as a Product of the Hall, Not a Politician's Mistake
+
+**Chapter:** 09 — Other countries
+**File:** 09_057i · v1 · 28 November 2026
+**Source:** the architect's question of 28 November 2026 after a public analysis of the results of Javier Milei's three years (27 November 2026); the author of the analysis is not named by the architect's decision — the logic is recorded. The architect's syllogism is verbatim, with three corrections he accepted. The facts follow the same analysis and are not checked against primary sources. There was no separate chapter on Argentina before this one; scattered — [009](../02-history/009-vaccine-tyrants.md) (Perón), [028 §58.7](../05-empirical-base/028-korea-miracle.md), [039b](../07-manifesto/039b-idealists-and-populist-cycle.md), [059b §6](../10-usa/059b-musk-milei-doge.md), [059o §6](../10-usa/059o-ship-turning-every-700-days.md).
+
+---
+
+*How to read. The public analysis of Milei's failure says: primitive recipes are contraindicated for a complex economy. This is true, and the chapter accepts it whole. The architect's move takes the step the analysis did not: if the recipes are produced by the hall, then the current electoral system itself is contraindicated for a complex economy. The chapter tests the syllogism, corrects three words in it, sets out a proof by contradiction for the supporter of "complex policy", and answers the blow that follows: "AB-EXIT is a primitive recipe too".*
+
+## 1. What happened
+
+- **December 2023.** Milei comes to power on three "pillars": devaluation, then stabilisation of the peso; deregulation; cutting social spending. The expectation — growth "by itself".
+- **Inflation** fell from triple digits (over 200 % for 2023) to 33 % year on year by November 2026. The result is real, but it is still the highest inflation among large economies, higher than Turkey's.
+- **Growth** "quickly collapsed"; the economy is sliding into recession (third-quarter data are expected in December).
+- **The exchange rate.** A stable peso made imports profitable: textile and other plants are closing. Argentina went the same way under Cavallo in the 1990s: exchange-rate-based stabilisation → overvaluation → imports displace domestic producers → crisis.
+- **The safety net.** Cutting social spending brought a rise in extreme poverty and weak demand — another brake.
+- **The hall.** Over 60 % disapprove of the president; the election is in October 2027. The region is the same: in Chile Kast's disapproval exceeded 60 % in his first year; in Brazil in October 2026 the Bolsonaro clan's candidate lost.
+
+## 2. The logic of "primitive recipes"
+
+As the public analysis builds it, in five steps.
+
+1. **The premise.** A modern economy is a complex open system with hundreds of parameters. Competitiveness indices begin with institutions — property rights, courts, contracts — and end with social capital. Three images: a plant needs light, water and feed, not a single "inflation 4 %, grow"; a pilot has a dashboard with dozens of buttons; "you cannot go through the eye of a needle with a chainsaw".
+2. **The definition.** A primitive recipe is a bet on one or two parameters in the expectation that the rest "will grow by itself".
+3. **The symmetry.** On the right — "we will come with a chainsaw and deregulate everything"; on the left — "we will nationalise everything, take from the rich and give to the poor". One is the mirror of the other.
+4. **The mechanism of failure.** The other parameters take revenge: the exchange rate → imports → domestic producers; cutting the safety net → poverty → demand. The analysis's reservation: Peronist spending was irresponsible and needed optimising — what is wrong is not the conclusion "cut" but the method.
+5. **The political floor.** People withdraw into private life and consider politics a dirty business; those in charge, "with the reins let go", bring things to a crisis; a demand arises for a "quick fixer" — with a chainsaw or with "take and divide"; people quickly vote for him and withdraw again; the fixer does not fix; the pendulum swings the region from the far right to the far left and back.
+
+The analysis's remedy: healthy centrism, a synthesis of the best ideas of different camps, Erhard's social market economy and the path of Central and Eastern Europe — and "talking to people about complexity", a new Enlightenment.
+
+The logic has two floors. On the economic floor there is a remedy — complex policy. On the political floor there is only a wish — enlightenment. The gap between the floors is the subject of the architect's move.
+
+## 3. The architect's move: the syllogism
+
+"Primitive recipes are contraindicated for a complex economy. But primitive recipes come entirely from primitive politicians elected by the current electoral system, and logically the current electoral system is contraindicated for a complex economy".
+
+The form is valid: if the system produces the recipes, and the recipes harm the economy, then the system harms the economy. The architect accepted correcting three words (28 November 2026).
+
+| Word | Why it is not quite so | Correction |
+|---|---|---|
+| "entirely" | single-parameter recipes also come from the unelected: an appointed central bank fixated on one target; an autocrat | "systematically": the system is not the only source, but it rewards the primitive recipe and punishes the complex one |
+| "primitive politicians" | Milei is a trained economist; he sells the simple because the hall buys the simple ([040m](../06-critique-arsenal/040m-cold-reader-audit.md), the ninth rule; states, not types) | "politicians who sell primitive recipes because the hall buys them" |
+| "contraindicated" | the counterexample: Erhard, Central and Eastern Europe, the EU — complex policy did pass under elections | it survived only where decisions were taken out of the hall: an independent central bank, a constitutional court, an external anchor (EU accession conditions, the Maastricht criteria), in West Germany in 1948 the occupation authority ([059o §6](../10-usa/059o-ship-turning-every-700-days.md): "but they did not have AB-EXIT either"); the taking-out itself feeds the next round of populism — "Brussels decides for us" ([055d](055d-uk-brexit.md)) |
+
+The syllogism in corrected form:
+
+1. Primitive recipes are contraindicated for a complex economy.
+2. The current electoral system creates demand for primitive recipes: in a hall with a free vote and a short horizon, a complex recipe with a long expense phase loses to a quick fixer ([059o §4b](../10-usa/059o-ship-turning-every-700-days.md): a long decision cannot be explained to the "apathetic"; [1f](../01-introduction/001f-core-electorate.md)).
+3. Therefore the current system systematically works against a complex economy. Complex policy survives under it only outside the hall, and taking decisions out of the hall itself breeds populism.
+4. There are two ways out: take more decisions out of the hall (technocracy, "special filters", [055c §3](055c-germany.md)) or change the hall itself. The second is the protocol: the steering is repaired, not the engine ([006b §3d](../02-history/006b-predecessors-and-gaps.md)).
+
+The conclusion "so autocracy is better" does not follow: autocracy produces primitive recipes itself — Venezuela ([057d](057d-venezuela.md)), a war paid for by cutting social spending. The comparison is with the existing system; the protocol does not replace it, it only changes the composition of the hall.
+
+## 4. A proof by contradiction for the supporter of "complex policy"
+
+Accept it whole: a complex economy needs a multi-criteria policy with a long expense phase — surgery, not a chainsaw. Such a policy has to pass through elections. But by the same analysis's diagnosis the current hall demands a quick fixer in a crisis and a cycle later sweeps away any reform with the pendulum. So either complex policy never wins in this hall — and centrism is left without a route (the analysis itself admits that for Latin America "hopes are weak") — or the hall must be changed. The complexity argument either leads to a dead end or confirms that the hall is repaired first.
+
+## 5. The blow: "AB-EXIT is a primitive recipe too: one rule for a complex system"
+
+A recipe and a rule are different things. A recipe prescribes an outcome — cut, devalue, distribute; these are the buttons on the dashboard, the engine. A rule presses no button: it changes who chooses the pilot — the steering ([006b §3d](../02-history/006b-predecessors-and-gaps.md)). The competitiveness indices the analysis relies on begin with institutions — property rights, courts, contracts — and these are simple rules within which a complex economy has lived for centuries; double entry is one rule for the whole economy ([048f](../08-implementation/048f-double-entry-elections.md)). AB-EXIT belongs to this series: an institution, not a recipe.
+
+The rule belongs to neither of the two "primitives": it cuts nothing and confiscates nothing; D is a return of one's own taxes, not a social programme ([013e §5](../03-theory/013e-economics-in-politics.md)); it cuts the electorate across the flanks, not along them ([1i](../01-introduction/001i-consequences.md)). In the analysis's own image: a pilot needs dozens of buttons, but someone has to decide who sits at the controls. Today that is decided by sleeping passengers woken by a chainsaw salesman.
+
+## 6. Why the centre is empty
+
+"Centrism is unpopular" — a puzzle for the analysis, a mechanism for the repository. The centrist voter — "the burned" and the cross-pressured — stopped coming; the hall is the flanks plus the brought ([021](../04-electoral-dynamics/021-centrist-void.md), [040ae §3](../06-critique-arsenal/040ae-sartori.md), [040ao](../06-critique-arsenal/040ao-morris.md)). Centrism loses not to people's taste but to the composition of the hall. After the rule the brought take D, the remaining vote weighs more, and the centre gets voters, not education.
+
+## 7. What Argentina has already shown in the repository — and what has come true
+
+- **A century of the pendulum:** populist → handouts → broken institutions → crisis → stabilisation → a new populist; nine defaults; from the top ten richest countries to triple-digit inflation ([028 §58.7](../05-empirical-base/028-korea-miracle.md)); Perón ([009](../02-history/009-vaccine-tyrants.md), [039b](../07-manifesto/039b-idealists-and-populist-cycle.md)).
+- **Argentina and Australia in 1900** — the same start; the difference is that one changed course every cycle; today the income gap is 4–5 times ([059o §6](../10-usa/059o-ship-turning-every-700-days.md)).
+- **The forecast is coming true.** [059b §6](../10-usa/059b-musk-milei-doge.md) records: shock therapy by decree without a majority will cause fatigue in 2–3 years, and the pendulum will swing. Three years on — disapproval above 60 %, recession, an election eleven months away.
+- **The explanations differ and do not interfere.** The public analysis: the wrong recipe (economics). The repository: the reforms have no hall able to endure until the income phase and no mechanism of irreversibility (politics). The second explains why even the right recipe would have lost.
+- **The architect's move in the same place** ([059b §6](../10-usa/059b-musk-milei-doge.md)): for Milei the rule is a buyout of minority shareholders and a guarantee against the Peronists' return. Three years on, Argentina is exactly the case where the pendulum is ready to swing back and there is nothing to stop it.
+
+## 8. A forecast with a check date 🟡
+
+October 2027, Argentina's general election. The assistant's estimate, not a measurement: the probability that Milei's camp loses the presidential election — 65–75 %; if it loses, the new government will repeal or freeze a significant part of the reforms in its first year — 60–70 %. Basis: disapproval above 60 % eleven months before the election, recession, the regional wave (Chile, Brazil). Check — by the election results and the new government's first year.
+
+## Weak point
+
+The facts (33 %, above 60 %, recession, plant closures) follow one public analysis and are not checked against INDEC data and polls. The exchange-rate thesis is one-sided: the fall of inflation from triple digits to 33 % is a real result, and the chapter does not devalue it. The three corrections to the syllogism are the assistant's, accepted by the architect. The West Germany and EU counterexample rests on 059o §6; there is no separate analysis of Erhard's history in the repository. The forecast is an estimate. 🟡
+
+---
+
+**Related:** [006b §3d](../02-history/006b-predecessors-and-gaps.md) · [059o §4b, §6](../10-usa/059o-ship-turning-every-700-days.md) · [059b §6](../10-usa/059b-musk-milei-doge.md) · [028 §58.7](../05-empirical-base/028-korea-miracle.md) · [009](../02-history/009-vaccine-tyrants.md) · [039b](../07-manifesto/039b-idealists-and-populist-cycle.md) · [021](../04-electoral-dynamics/021-centrist-void.md) · [040ae §3](../06-critique-arsenal/040ae-sartori.md) · [055c §3](055c-germany.md) · [055d](055d-uk-brexit.md) · [057d](057d-venezuela.md) · [048f](../08-implementation/048f-double-entry-elections.md) · [013e §5](../03-theory/013e-economics-in-politics.md) · [1f](../01-introduction/001f-core-electorate.md) · [1g](../01-introduction/001g-objections-index.md) · [1i](../01-introduction/001i-consequences.md)

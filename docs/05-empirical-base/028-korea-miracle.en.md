@@ -757,6 +757,7 @@ Without the short-sighted populist episodes Argentina would be rich to this day,
 
 AB-EXIT is precisely the point of leverage Argentina did not have. Milei today (a libertarian with a chainsaw) is what happens when the loop finally exhausts itself: a radical counter-reaction. AB-EXIT could have prevented the need for Milei by preventing the Peronist loop in principle. You do not need a chainsaw if the house has not become overgrown.
 
+*Continuation (28 November 2026): Milei's three years, the pendulum forecast and the architect's move — [057i](../09-other-countries/057i-argentina.md).*
 ### 58.8. Synthesis of the three cases
 
 Korea: consistency produces a miracle (at the price of freedom — authoritarianism). Argentina: the absence of a point of leverage produces a century-long loop (at the price of prosperity — populism). AB-EXIT: a point of leverage produces consistency democratically (without the loss of freedom or prosperity).
