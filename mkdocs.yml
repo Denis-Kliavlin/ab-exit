@@ -268,6 +268,7 @@ plugins:
             "40by. Стивен Пинкер": "40by. Steven Pinker"
             "40bz. Семь доводов против референдума": "40bz. Seven Arguments against the Referendum"
             "40ca. Вокизм": "40ca. Wokeism"
+            "40cb. Станислав Лем": "40cb. Stanisław Lem"
             "33c. Язык протокола": "33c. The Language of the Protocol"
             "34b. Корпоративные аналогии": "34b. Corporate Analogies"
             "39b. Идеалисты и цикл популизма": "39b. Idealists and the Populist Cycle"
@@ -498,6 +499,7 @@ nav:
       - "40by. Стивен Пинкер": 06-critique-arsenal/040by-pinker.md
       - "40bz. Семь доводов против референдума": 06-critique-arsenal/040bz-seven-arguments-referendum.md
       - "40ca. Вокизм": 06-critique-arsenal/040ca-wokeism.md
+      - "40cb. Станислав Лем": 06-critique-arsenal/040cb-lem.md
   - "II. Социальная архитектура":
     - "Глава 7. Манифест и стратегия":
       - "33. Двойная капитуляция Gemini Pro (мнение архитектора)": 07-manifesto/033-manifesto.md
