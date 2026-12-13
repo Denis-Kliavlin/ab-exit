@@ -318,6 +318,14 @@
 **Where in detail:** [040cb §2](../06-critique-arsenal/040cb-lem.md), [006b §3c](../02-history/006b-predecessors-and-gaps.md).
 **What is unknown:** the share of those who would take the money out of need although they would decide well — the assistant's estimate is 10–25 % of the takers; it is part of the same one unknown number (1d).
 
+
+## "D is one more item of spending: the budget is leaky as it is, and you add a payment"
+
+**What is true:** D is a real budget line, and it is paid from the same taxes.
+**Answer:** D is the only spending without an agent's mark-up: of 100 roubles about 99.6 reach the person (benchmark — Social Security, administration 0.4 %), while through procurement 5 to 100 roubles do (the lamp and the traffic light, 019h). The "apathetic" person with D leaves the hall himself and gets his share without an intermediary; the angry, who were always against ×10, stop drowning and vote with weight ×2 (the architect's moves: "The parasite lives off the absence of counteraction from the apathetic"; "They are always equally angry, but they drown in the apathetic"). And D gives a ruler: any programme can be compared with "give this money to people directly", transport with a taxi trip.
+**Where in detail:** [019h §8–9](../04-electoral-dynamics/019h-lamp-and-taxi-test.md), [015c §6](../03-theory/015c-sign-change.md).
+**What is unknown:** how leaky procurement is in a given country — a measurement on contracts; the cost of administering D at the first launch — an estimate of 1–5 %.
+
 ## Weak point
 
 The index closes the objections that have already been met; a new objection gets here only after someone has raised it. The answers are short on purpose and lose the caveats that stand in the long chapters; when they disagree the long chapter is right, and when chapters disagree, 1d and the charter. And the three "unknowns" on this page — selection by income, transfer of votes to the candidate, the loan in the US — the index does not close: the first two wait for a pilot and a poll, the third for a lawyer.

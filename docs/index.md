@@ -151,6 +151,7 @@
 - [19e. Штраф за мужа](04-electoral-dynamics/019e-marriage-penalty.md)
 - [19f. Вектор: изведение мужчин](04-electoral-dynamics/019f-men-vector.md)
 - [19g. Вторая волна выхода](04-electoral-dynamics/019g-second-wave-of-exit.md)
+- [19h. Фонарь ×10 и такси-тест: цена чужих денег и единственная трата без наценки](04-electoral-dynamics/019h-lamp-and-taxi-test.md)
 20. [AB-EXIT сильнее UBI](04-electoral-dynamics/020-stronger-than-ubi.md)
 21. [Пустота центристов — первая эмоциональная речь](04-electoral-dynamics/021-centrist-void.md)
 22. [Консенсусная тема — объединяет три лагеря](04-electoral-dynamics/022-consensus-theme.md)

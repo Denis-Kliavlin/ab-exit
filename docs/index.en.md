@@ -200,6 +200,7 @@ Short answers for a citizen, a mayor, a finance officer, a donor, a journalist, 
 - [19e. The Marriage Penalty](04-electoral-dynamics/019e-marriage-penalty.md)
 - [19f. The Vector: Wearing Down Men](04-electoral-dynamics/019f-men-vector.md)
 - [19g. The Second Wave of Exit](04-electoral-dynamics/019g-second-wave-of-exit.md)
+- [19h. The ×10 Lamp and the Taxi Test: the Price of Other People's Money and the Only Spending without a Mark-up](04-electoral-dynamics/019h-lamp-and-taxi-test.md)
    - [23c. Compulsory Voting: A Hundred Years of the Mirror Experiment](05-empirical-base/023c-compulsory-voting.md)
    - [23d. Democracy Vouchers: Public Money for a Political Decision](05-empirical-base/023d-democracy-vouchers.md)
    - [23e. Deliberation and Citizens' Assemblies: Quality Without a Door](05-empirical-base/023e-deliberation-assemblies.md)

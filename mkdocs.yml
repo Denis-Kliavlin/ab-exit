@@ -111,6 +111,7 @@ plugins:
             "19e. Штраф за мужа": "19e. The Marriage Penalty"
             "19f. Вектор: изведение мужчин": "19f. The Vector: Wearing Down Men"
             "19g. Вторая волна выхода": "19g. The Second Wave of Exit"
+            "19h. Фонарь ×10 и такси-тест": "19h. The ×10 Lamp and the Taxi Test"
             "20. AB-EXIT сильнее UBI": "20. AB-EXIT Is Stronger Than UBI"
             "21. Лицемерие священности и избирательная защита": "21. The Hypocrisy of Sacredness and Selective Protection"
             "22. Пустота центристов": "22. The Centrist Void"
@@ -386,6 +387,7 @@ nav:
       - "19e. Штраф за мужа": 04-electoral-dynamics/019e-marriage-penalty.md
       - "19f. Вектор: изведение мужчин": 04-electoral-dynamics/019f-men-vector.md
       - "19g. Вторая волна выхода": 04-electoral-dynamics/019g-second-wave-of-exit.md
+      - "19h. Фонарь ×10 и такси-тест": 04-electoral-dynamics/019h-lamp-and-taxi-test.md
       - "20. AB-EXIT сильнее UBI": 04-electoral-dynamics/020-stronger-than-ubi.md
       - "21. Лицемерие священности и избирательная защита": 04-electoral-dynamics/021-centrist-void.md
       - "22. Пустота центристов": 04-electoral-dynamics/022-consensus-theme.md

@@ -116,7 +116,7 @@ A second cut of 30.09.2026 — not by level of conception but by content: where 
 
 1. Feedback: the price and the counter — a sensor below the level of propaganda, a reading every cycle ([048c.4](../08-implementation/048c-science-national-suicide.md)).
 2. The object's veto: the rule is introduced and changed only by referendum; the elected lose one key — to the electoral law ([040ae §1](../06-critique-arsenal/040ae-sartori.md)).
-3. Selection: comparison of districts and jurisdictions by the share of takers — public, every cycle, without war.
+3. Selection: comparison of districts and jurisdictions by the share of takers — public, every cycle, without war. The architect's move about the reef: a species ten times worse than its neighbours disappears on a reef in 3–5 generations; a state survives with a ×10 lamp because it lives in an aquarium — without a competitor, on compulsory feeding and without death ([019h §6](../04-electoral-dynamics/019h-lamp-and-taxi-test.md)).
 4. The unit: D — the price of the vote; the share of takers — the instrument's reading.
 5. Sacredness: the right is untouched, everyone's and every cycle; the price is named a return of one's own taxes — the sacred stays, the ban on measurement is lifted.
 6. The axis: the first mechanism on the exit axis.

@@ -20,7 +20,7 @@ A common mistake (easy to make out of a wish to look cautious) is to name the lo
 
 **Layer 1. Direct corruption (bribes, kickbacks, embezzlement).** The UN and the World Bank estimate global corruption at ~5 % of world GDP. But that is a planetary average, including Denmark and Singapore. For countries with problematic governance (Argentina, Ukraine, Russia) the estimates of direct corruption are 10–15 % of GDP.
 
-**Layer 2. Inefficient public procurement.** The state systematically buys above market: a road for $1M from a private party = $3M from the state. Often not theft but the absence of efficiency pressure. The OECD estimates losses in public procurement at 10–30 % of its volume; public procurement = 12–20 % of GDP. Arithmetic: 20 % × 20 % = 4 % of GDP on procurement alone.
+**Layer 2. Inefficient public procurement.** The state systematically buys above market: a road for $1M from a private party = $3M from the state. Often not theft but the absence of efficiency pressure. The OECD estimates losses in public procurement at 10–30 % of its volume; public procurement = 12–20 % of GDP. Arithmetic: 20 % × 20 % = 4 % of GDP on procurement alone. A measurement on identical goods (Bandiera, Prat, Valletti, Italy, AER 2009): 83 % of the overpayment is passive waste (procedures, over-insurance), 17 % active (kickbacks). The analysis on a lamp and a traffic light — [019h](019h-lamp-and-taxi-test.md).
 
 **Layer 3. Insane construction and ghost projects.** California High-Speed Rail: $128 billion, 0 km. Airports, bridges, stadiums to nowhere — "white elephants". In Argentina — the unfinished state enterprises of the Perón era. One-off write-offs of tens of billions; spread over the years — a further few per cent of GDP permanently.
 

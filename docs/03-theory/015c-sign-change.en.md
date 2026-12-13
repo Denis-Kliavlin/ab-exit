@@ -81,6 +81,8 @@ A test of the scale "improvement or change of sign" — the most down-to-earth p
 
 The same principle in small as in big politics: quality grows not from moral appeals but from a construction in which a bad state is unprofitable for someone.
 
+*Addendum of 13 December 2026.* The same analysis on a good of measurable quality — a lamp and a traffic light from the diodes to the intersection, the reef, the mark-up parasite and the taxi test for transport: [019h](../04-electoral-dynamics/019h-lamp-and-taxi-test.md).
+
 ## 7. Who refuses the money and why that is not stupidity
 
 The one who refuses D does not "fail to count" — he counts other quantities: not "$1,000 > one vote" but "$1,000 < the damage from bad government, the loss of the norm, the loss of influence, the loss of the status of principle". Three types of refusal: rational pragmatic ("if noise elects a bad government, I lose more than $1,000"), value-based but not stupid ("I don't sell participation, even for money"), status-based ("it matters more to me to be one of those who decide"). This is not stupidity, it is a different utility function; to refuse a concrete thousand for the sake of influence you need either calculation or a strong internal norm.
