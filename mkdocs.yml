@@ -44,6 +44,10 @@ theme:
 extra_css:
   - assets/stylesheets/ab-exit-theme.css
 
+# Publishes the Markdown source of every chapter as plain text under /raw/ (for AI readers).
+hooks:
+  - scripts/mkdocs_hooks.py
+
 plugins:
   - search:
       lang:

@@ -5,6 +5,33 @@
   A reader - human or AI - who lands on a single chapter sees the rule itself
   before the chapter's own wording. See docs/06-critique-arsenal/040m, section 5f, rule 8.
 #}
+{#
+  Plain-text twin of the page. The HTML of a chapter is about 170 KB and the article
+  starts at about 80 % of it, after the book-style navigation; a reader with a small
+  fetch budget never reaches the text. scripts/mkdocs_hooks.py publishes the Markdown
+  source under /raw/; here the page announces it twice: in <head> and as the first
+  link of <body> (hidden until focused, like the "skip to content" link).
+#}
+{% block extrahead %}
+  {{ super() }}
+  {% if page and page.file %}
+    {% set abx_loc = i18n_page_locale | default(config.theme.language) %}
+    {% set abx_src = page.file.src_uri %}
+    {% set abx_base = abx_src[:-6] if abx_src.endswith(".en.md") else abx_src[:-3] %}
+    <link rel="alternate" type="text/plain" title="Plain text (Markdown) of this page" href="{{ config.site_url }}{{ "raw/en/" if abx_loc == "en" else "raw/" }}{{ abx_base }}.md">
+  {% endif %}
+{% endblock %}
+
+{% block header %}
+  {% if page and page.file %}
+    {% set abx_loc = i18n_page_locale | default(config.theme.language) %}
+    {% set abx_src = page.file.src_uri %}
+    {% set abx_base = abx_src[:-6] if abx_src.endswith(".en.md") else abx_src[:-3] %}
+    <a class="md-skip" href="{{ config.site_url }}{{ "raw/en/" if abx_loc == "en" else "raw/" }}{{ abx_base }}.md">{% if abx_loc == "en" %}Plain-text version of this page (Markdown, no navigation){% else %}Текстовая версия этой страницы (Markdown, без меню){% endif %}</a>
+  {% endif %}
+  {{ super() }}
+{% endblock %}
+
 {% block content %}
   {% if not page.is_homepage and not page.file.src_uri.startswith('index.') %}
     {% set loc = i18n_page_locale | default(config.theme.language) %}

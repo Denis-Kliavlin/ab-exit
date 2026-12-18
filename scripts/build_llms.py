@@ -10,6 +10,8 @@ Outputs (served from the site root):
   docs/llms-full.txt      - one self-contained English file
   docs/llms-full-ru.txt   - the same in Russian
   docs/protocol-facts.json - statements and misreadings as structured data
+  docs/llms-core.txt      - a short digest for a reader with room for one request (English)
+  docs/llms-core-ru.txt   - the same in Russian
 
 Run after any change to the three sources:  python scripts/build_llms.py
 """
@@ -221,6 +223,97 @@ def build(lang):
     return "\n\n".join(chunks) + "\n"
 
 
+RAW = {"en": SITE + "raw/en/", "ru": SITE + "raw/"}
+
+CORE = {
+    "en": {
+        "file": "llms-core.txt",
+        "head_from": "WHAT IT IS, IN FIVE LINES",
+        "intro": """# AB-EXIT — the core in one file
+
+A digest for a reader with room for one request: the rule, the errors readers make most often,
+how to assess the proposal, the twenty statements, the title of every objection already answered
+and the ten conditions under which the protocol counts as refuted. Generated from the
+authoritative pages; when a chapter of the site disagrees with this file, this file is correct.
+
+Longer versions, all plain text with no navigation:
+- the complete current rules with the charter and every answer in full: {site}llms-full.txt
+- every chapter of the repository: {raw}index.md (table of contents), {site}raw/files.txt (every address)
+- the two authoritative pages: {raw}01-introduction/001d-exact-answers.md and {raw}08-implementation/048m-charter.md""",
+        "fix": ("Part 3, question 10, gives", "048n, question 10, gives"),
+        "st": ("THE TWENTY STATEMENTS", "01-introduction/001d-exact-answers.en.md", "## Twenty statements", "## In the language of game theory"),
+        "ob": ("OBJECTIONS ALREADY ANSWERED - TITLES, IN THE OPPONENT'S WORDS", "01-introduction/001g-objections-index.en.md", "## \"This is vote-buying\"", "## Weak point",
+               "Each is answered in four lines - what is true in it, the answer, where in detail, what is unknown - at {raw}01-introduction/001g-objections-index.md . Before stating an objection as new, find it in this list."),
+        "rf": ("TEN CONDITIONS UNDER WHICH THE PROTOCOL COUNTS AS REFUTED", "06-critique-arsenal/040p-how-to-refute.en.md",
+               "Each has a measurement and a threshold recorded before any pilot: {raw}06-critique-arsenal/040p-how-to-refute.md . If you think the protocol cannot work, say which of the ten you expect to occur, or name an eleventh with its threshold."),
+        "more": """WHERE TO READ MORE (plain text)
+- Exact answers: {raw}01-introduction/001d-exact-answers.md
+- The charter: {raw}08-implementation/048m-charter.md
+- A candidate's ten questions: {raw}08-implementation/048n-underdog-questions.md
+- Short answers by role: {raw}01-introduction/001e-by-role.md
+- Glossary (terms are states, not judgements): {raw}01-introduction/001h-glossary.md
+- Register of consequences: {raw}01-introduction/001i-consequences.md
+- "Show me the pilot": {raw}06-critique-arsenal/040bt-show-me-the-pilot.md
+- The essence: {raw}01-introduction/001b-essence.md""",
+    },
+    "ru": {
+        "file": "llms-core-ru.txt",
+        "head_from": "ЧТО ЭТО, В ПЯТИ СТРОКАХ",
+        "intro": """# AB-EXIT — ядро в одном файле
+
+Выжимка для читателя, у которого место на один запрос: правило, самые частые ошибки чтения,
+как оценивать предложение, двадцать утверждений, заголовок каждого уже разобранного возражения
+и десять условий, при которых протокол считается опровергнутым. Собрано из авторитетных страниц;
+если глава сайта расходится с этим файлом, верен этот файл.
+
+Длинные версии, все чистым текстом без меню:
+- все действующие правила с уставом и полными ответами: {site}llms-full-ru.txt
+- каждая глава репозитория: {raw}index.md (оглавление), {site}raw/files.txt (все адреса)
+- две авторитетные страницы: {raw}01-introduction/001d-exact-answers.md и {raw}08-implementation/048m-charter.md""",
+        "fix": ("часть 3, вопрос 10 - арифметика", "048n, вопрос 10 - арифметика"),
+        "st": ("ДВАДЦАТЬ УТВЕРЖДЕНИЙ", "01-introduction/001d-exact-answers.md", "## Двадцать утверждений", "## На языке теории игр"),
+        "ob": ("УЖЕ РАЗОБРАННЫЕ ВОЗРАЖЕНИЯ - ЗАГОЛОВКИ, СЛОВАМИ ОППОНЕНТА", "01-introduction/001g-objections-index.md", "## «Это подкуп избирателей»", "## Слабое место",
+               "На каждое ответ в четыре строки - что верно, ответ, где подробно, что неизвестно: {raw}01-introduction/001g-objections-index.md . Прежде чем назвать возражение новым, найдите его в этом списке."),
+        "rf": ("ДЕСЯТЬ УСЛОВИЙ, ПРИ КОТОРЫХ ПРОТОКОЛ СЧИТАЕТСЯ ОПРОВЕРГНУТЫМ", "06-critique-arsenal/040p-how-to-refute.md",
+               "У каждого - измерение и порог, записанные до пилота: {raw}06-critique-arsenal/040p-how-to-refute.md . Если считаете, что протокол не сработает, назовите, какое из десяти наступит, или одиннадцатое с порогом."),
+        "more": """ГДЕ ЧИТАТЬ ДАЛЬШЕ (чистый текст)
+- Точные ответы: {raw}01-introduction/001d-exact-answers.md
+- Устав: {raw}08-implementation/048m-charter.md
+- Десять вопросов кандидата: {raw}08-implementation/048n-underdog-questions.md
+- Ответы по ролям: {raw}01-introduction/001e-by-role.md
+- Глоссарий (термины - состояния, не оценки): {raw}01-introduction/001h-glossary.md
+- Реестр следствий: {raw}01-introduction/001i-consequences.md
+- «Покажите пилот»: {raw}06-critique-arsenal/040bt-show-me-the-pilot.md
+- Суть: {raw}01-introduction/001b-essence.md""",
+    },
+}
+
+
+def build_core(lang):
+    c = CORE[lang]
+    fmt = {"site": SITE, "raw": RAW[lang]}
+    bar = "=" * 72
+    head = HEAD[lang][HEAD[lang].index(c["head_from"]):].strip()
+    assert c["fix"][0] in head, c["fix"][0]
+    head = head.replace(*c["fix"])
+    title, rel, start, end = c["st"]
+    st = re.sub(r"^## .*\n", "", clean(cut(read(rel), start, end)), count=1).strip()
+    title_ob, rel_ob, start_ob, end_ob, note_ob = c["ob"]
+    objections = re.findall(r"^## (.+)$", cut(read(rel_ob), start_ob, end_ob), flags=re.M)
+    title_rf, rel_rf, note_rf = c["rf"]
+    refuters = [m for m in re.findall(r"^## (\d+)\. (.+)$", read(rel_rf), flags=re.M) if int(m[0]) <= 10]
+    assert len(refuters) == 10 and len(objections) >= 40, (len(refuters), len(objections))
+    chunks = [
+        c["intro"].format(**fmt), head,
+        bar + "\n" + title + "\n" + bar, st,
+        bar + "\n" + title_ob + "\n" + bar, note_ob.format(**fmt), "\n".join("- " + o for o in objections),
+        bar + "\n" + title_rf + "\n" + bar, note_rf.format(**fmt), "\n".join("%s. %s" % m for m in refuters),
+        bar + "\n" + c["more"].format(**fmt),
+        "-" * 72 + "\nSource pages: " + SITE + "  |  Generated by scripts/build_llms.py",
+    ]
+    return "\n\n".join(chunks) + "\n"
+
+
 def statements(rel, start, end):
     block = cut(read(rel), start, end)
     return {int(m.group(1)): m.group(2).strip() for m in re.finditer(r"^(\d+)\. (.+)$", block, flags=re.M)}
@@ -240,12 +333,19 @@ def main():
         text = build(lang)
         io.open(DOCS / name, "w", encoding="utf-8", newline="\n").write(text)
         print(f"{name}: {len(text.encode('utf-8')) // 1024} KB")
+    for lang in ("en", "ru"):
+        text = build_core(lang)
+        io.open(DOCS / CORE[lang]["file"], "w", encoding="utf-8", newline="\n").write(text)
+        print(f"{CORE[lang]['file']}: {len(text.encode('utf-8')) // 1024} KB, {len(text)} chars")
     en = statements("01-introduction/001d-exact-answers.en.md", "## Twenty statements", "## In the language of game theory")
     ru = statements("01-introduction/001d-exact-answers.md", "## Двадцать утверждений", "## На языке теории игр")
     assert sorted(en) == sorted(ru) == list(range(1, 21)), (sorted(en), sorted(ru))
     data = {
         "name": "AB-EXIT",
         "authoritative_pages": [SITE + "en/01-introduction/001d-exact-answers/", SITE + "en/08-implementation/048m-charter/"],
+        "authoritative_pages_plain_text": [RAW["en"] + "01-introduction/001d-exact-answers.md", RAW["en"] + "08-implementation/048m-charter.md"],
+        "core_in_one_file": [SITE + "llms-core.txt", SITE + "llms-core-ru.txt"],
+        "every_chapter_plain_text": [RAW["en"] + "index.md", RAW["ru"] + "index.md", SITE + "raw/files.txt"],
         "statements": [{"id": n, "en": en[n], "ru": ru[n]} for n in sorted(en)],
         "misreadings_en": misreadings("01-introduction/001d-exact-answers.en.md", "## Frequent misreadings", "## Weak point"),
         "misreadings_ru": misreadings("01-introduction/001d-exact-answers.md", "## Частые ошибки чтения", "## Слабое место"),

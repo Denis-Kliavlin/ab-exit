@@ -4,6 +4,19 @@
     "https://docs.ab-exit.com/en/01-introduction/001d-exact-answers/",
     "https://docs.ab-exit.com/en/08-implementation/048m-charter/"
   ],
+  "authoritative_pages_plain_text": [
+    "https://docs.ab-exit.com/raw/en/01-introduction/001d-exact-answers.md",
+    "https://docs.ab-exit.com/raw/en/08-implementation/048m-charter.md"
+  ],
+  "core_in_one_file": [
+    "https://docs.ab-exit.com/llms-core.txt",
+    "https://docs.ab-exit.com/llms-core-ru.txt"
+  ],
+  "every_chapter_plain_text": [
+    "https://docs.ab-exit.com/raw/en/index.md",
+    "https://docs.ab-exit.com/raw/index.md",
+    "https://docs.ab-exit.com/raw/files.txt"
+  ],
   "statements": [
     {
       "id": 1,

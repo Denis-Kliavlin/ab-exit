@@ -39,5 +39,7 @@ Allow: /
 
 Sitemap: https://docs.ab-exit.com/sitemap.xml
 
+# For AI readers: /llms.txt (index), /llms-core.txt (the core in one request, 24 KB; RU: /llms-core-ru.txt),
+# /raw/en/index.md and /raw/index.md (every chapter as plain text, no navigation), /raw/files.txt (every address)
 # Everything in force in one file: https://docs.ab-exit.com/llms-full.txt (EN), /llms-full-ru.txt (RU), /llms.txt (index)
 # Mirror outside Cloudflare: https://ab-exit.com/llms-full.txt , https://ab-exit.com/llms-full-ru.txt , https://ab-exit.com/llms.txt

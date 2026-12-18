@@ -1,0 +1,7 @@
+# Cloudflare Pages response headers.
+# The raw tree is the Markdown source of every chapter, published for readers
+# that cannot get through the HTML navigation (AI assistants first of all).
+# Served as text/plain: some fetchers accept text/plain and refuse text/markdown.
+/raw/*
+  Content-Type: text/plain; charset=utf-8
+  Access-Control-Allow-Origin: *
