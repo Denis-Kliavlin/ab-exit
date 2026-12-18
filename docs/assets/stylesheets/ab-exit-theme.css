@@ -122,3 +122,17 @@
 .abx-rule p { margin: 0 0 0.35rem; }
 .abx-rule p:last-child { margin-bottom: 0; }
 @media print { .abx-rule { display: none; } }
+
+/* Article first in the HTML (overrides/main.html renders the content before the sidebars,
+   so that a reader taking only the beginning of a page gets the text, not the navigation).
+   On screen nothing moves: the navigation sidebar is ordered back to the left, and the two
+   margins the theme attached with sibling selectors (sidebar ~ content) are set here. */
+.md-main__inner > .md-sidebar--primary { order: -1; }
+@media screen and (min-width: 76.25em) {
+    [dir=ltr] .md-main__inner:has(> .md-sidebar--primary:not([hidden])) > .md-content > .md-content__inner { margin-left: 1.2rem; }
+    [dir=rtl] .md-main__inner:has(> .md-sidebar--primary:not([hidden])) > .md-content > .md-content__inner { margin-right: 1.2rem; }
+}
+@media screen and (min-width: 60em) {
+    [dir=ltr] .md-main__inner:has(> .md-sidebar--secondary:not([hidden])) > .md-content > .md-content__inner { margin-right: 1.2rem; }
+    [dir=rtl] .md-main__inner:has(> .md-sidebar--secondary:not([hidden])) > .md-content > .md-content__inner { margin-left: 1.2rem; }
+}

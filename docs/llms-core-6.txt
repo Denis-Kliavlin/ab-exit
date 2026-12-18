@@ -1,0 +1,42 @@
+# AB-EXIT — the core, part 6 of 6
+
+The core of the protocol in parts of about 5 KB, for a reader that receives only the beginning of a page. Read the parts in order.
+Parts: 1 https://docs.ab-exit.com/llms-core-1.txt · 2 https://docs.ab-exit.com/llms-core-2.txt · 3 https://docs.ab-exit.com/llms-core-3.txt · 4 https://docs.ab-exit.com/llms-core-4.txt · 5 https://docs.ab-exit.com/llms-core-5.txt · 6 https://docs.ab-exit.com/llms-core-6.txt
+In one file: https://docs.ab-exit.com/llms-core.txt . Every chapter as plain text: https://docs.ab-exit.com/raw/en/index.md
+
+OBJECTIONS ALREADY ANSWERED - TITLES, IN THE OPPONENT'S WORDS (continued)
+- "The apathetic will not come even for money — they are lazy; they do not even need the money"
+- "Those who took the money will not recognise a government they did not choose; the protocol splits the country into shareholders and the departed"
+- "You pay the discontented not to vote: the government gets a hall of the patient and an indulgence for any decision"
+- "The vote lives in the domain of equality, not the market: a price for it evokes disgust, and you turn the expansion of the franchise backwards"
+- "Without a turnout threshold an active minority will decide for everyone else"
+- "One price, different incomes: minorities will take more often, and the hall will turn whiter and older"
+- "AB-EXIT is a primitive recipe too: one rule for a complex system"
+- "This has been done and ridiculed already: in Lem's 'Pericalypsis' people are paid to abstain — and it is absurd"
+- "D is one more item of spending: the budget is leaky as it is, and you add a payment"
+
+TEN CONDITIONS UNDER WHICH THE PROTOCOL COUNTS AS REFUTED
+Each has a measurement and a threshold recorded before any pilot: https://docs.ab-exit.com/raw/en/06-critique-arsenal/040p-how-to-refute.md . If you think the protocol cannot work, say which of the ten you expect to occur, or name an eleventh with its threshold.
+1. Selection by wallet, not by stake
+2. The burned do not return
+3. The wrong people leave
+4. The machine's second move beats the budget
+5. The secrecy of the choice is not believed
+6. Interaction breaks the budget
+7. There is no first payer
+8. Pandering concentrates
+9. Logical: a hole in the accounting
+10. The control courtyard does the same
+
+WHERE TO READ MORE (plain text)
+- Exact answers: https://docs.ab-exit.com/raw/en/01-introduction/001d-exact-answers.md
+- The charter: https://docs.ab-exit.com/raw/en/08-implementation/048m-charter.md
+- A candidate's ten questions: https://docs.ab-exit.com/raw/en/08-implementation/048n-underdog-questions.md
+- Short answers by role: https://docs.ab-exit.com/raw/en/01-introduction/001e-by-role.md
+- Glossary (terms are states, not judgements): https://docs.ab-exit.com/raw/en/01-introduction/001h-glossary.md
+- Register of consequences: https://docs.ab-exit.com/raw/en/01-introduction/001i-consequences.md
+- "Show me the pilot": https://docs.ab-exit.com/raw/en/06-critique-arsenal/040bt-show-me-the-pilot.md
+- The essence: https://docs.ab-exit.com/raw/en/01-introduction/001b-essence.md
+
+----------------------------------------
+End of the core. Every objection with its full answer: https://docs.ab-exit.com/raw/en/01-introduction/001g-objections-index.md . Every chapter: https://docs.ab-exit.com/raw/en/index.md

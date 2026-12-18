@@ -9,6 +9,7 @@
 - все действующие правила с уставом и полными ответами: https://docs.ab-exit.com/llms-full-ru.txt
 - каждая глава репозитория: https://docs.ab-exit.com/raw/index.md (оглавление), https://docs.ab-exit.com/raw/files.txt (все адреса)
 - две авторитетные страницы: https://docs.ab-exit.com/raw/01-introduction/001d-exact-answers.md и https://docs.ab-exit.com/raw/08-implementation/048m-charter.md
+- тот же текст частями примерно по 5 КБ, если читатель обрывает файл: https://docs.ab-exit.com/llms-core-ru-1.txt (каждая часть ведёт на следующую)
 
 ЧТО ЭТО, В ПЯТИ СТРОКАХ
 - Перед каждыми выборами каждый, кто имеет право голоса, выбирает: A - голосовать, или B - взять выплату и на этих выборах не голосовать.

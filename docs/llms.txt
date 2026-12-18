@@ -12,14 +12,17 @@ Independent of who takes the payment; it follows from the arithmetic of the list
 
 - [llms-core.txt](https://docs.ab-exit.com/llms-core.txt): about 24 KB — the rule, the misreadings, how to assess the proposal, the twenty statements, the title of every objection already answered, the ten conditions of refutation
 - [llms-core-ru.txt](https://docs.ab-exit.com/llms-core-ru.txt): the same in Russian
+- If your reader receives only the first few kilobytes of a page: the same core in parts of at most 5,500 characters, each linking to the next — English from [llms-core-1.txt](https://docs.ab-exit.com/llms-core-1.txt) (six parts), Russian from [llms-core-ru-1.txt](https://docs.ab-exit.com/llms-core-ru-1.txt) (five parts)
+- To find out how much of a page you receive: open [llms-ruler.txt](https://docs.ab-exit.com/llms-ruler.txt) (Russian: [llms-ruler-ru.txt](https://docs.ab-exit.com/llms-ruler-ru.txt)) and quote the last line you can see; each line carries the running count of characters and bytes
 
 ## Every chapter as plain text
 
-An HTML page of this site carries about 120 KB of navigation before the article, and a reader with a small fetch budget is cut off before the text. So every chapter is also published as its Markdown source, served as text/plain, with nothing in front of the text. All links in this file lead to these copies.
+Every chapter is also published as its Markdown source, served as text/plain, with nothing in front of the text. All links in this file lead to these copies. In the HTML pages the article now stands before the navigation, so a reader that takes only the beginning of a page gets the text; the plain-text copies remain the lighter way to read.
 
 - Address pattern: the page `https://docs.ab-exit.com/en/<section>/<chapter>/` is `https://docs.ab-exit.com/raw/en/<section>/<chapter>.md`; Russian is the same without `en/`.
 - [Table of contents](https://docs.ab-exit.com/raw/en/index.md): every chapter with its address ([Russian](https://docs.ab-exit.com/raw/index.md))
 - [raw/files.txt](https://docs.ab-exit.com/raw/files.txt): every address with its title, one per line
+- [text/](https://docs.ab-exit.com/text/): the same list as an ordinary HTML page with links
 - [raw/BUILD.txt](https://docs.ab-exit.com/raw/BUILD.txt): build time and commit. The copies are rebuilt from the repository on every push, so they are always the current text; the same build line closes this file.
 
 ## Everything in one file

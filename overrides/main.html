@@ -1,6 +1,23 @@
 {% extends "base.html" %}
 
 {#
+  The article first, the navigation after it - in the HTML only.
+  The book-style navigation is about 100 KB of markup. In the theme it stands before the
+  article, so a reader that takes only the beginning of a page (an AI assistant's fetcher)
+  never reaches the text. Here the content block is rendered first and the two sidebars
+  after it; the visual order is restored in ab-exit-theme.css ("Article first in the HTML").
+  The sidebars are rendered by the theme's own block, so nothing is copied from the theme.
+#}
+{% set abx = namespace(nav_late=false) %}
+{% block site_nav %}{% if abx.nav_late %}{{ super() }}{% endif %}{% endblock %}
+{% block container %}
+  {{ super() }}
+  {% set abx.nav_late = true %}
+  {{ self.site_nav() }}
+  {% set abx.nav_late = false %}
+{% endblock %}
+
+{#
   One standard note at the top of every page except the home page.
   A reader - human or AI - who lands on a single chapter sees the rule itself
   before the chapter's own wording. See docs/06-critique-arsenal/040m, section 5f, rule 8.

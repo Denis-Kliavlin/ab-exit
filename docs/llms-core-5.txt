@@ -1,0 +1,56 @@
+# AB-EXIT — the core, part 5 of 6
+
+The core of the protocol in parts of about 5 KB, for a reader that receives only the beginning of a page. Read the parts in order.
+Parts: 1 https://docs.ab-exit.com/llms-core-1.txt · 2 https://docs.ab-exit.com/llms-core-2.txt · 3 https://docs.ab-exit.com/llms-core-3.txt · 4 https://docs.ab-exit.com/llms-core-4.txt · 5 https://docs.ab-exit.com/llms-core-5.txt · 6 https://docs.ab-exit.com/llms-core-6.txt
+In one file: https://docs.ab-exit.com/llms-core.txt . Every chapter as plain text: https://docs.ab-exit.com/raw/en/index.md
+
+THE TWENTY STATEMENTS (continued)
+What such a change of control is called. In accounting — the move from single to double entry: Pacioli in 1494 described the practice that made banks and audit possible; elections today are kept in single entry, the protocol adds a second — the bank register of payments — and reconciliation. In audit — the move from sample checks to full coverage and from after-the-fact control to control by design: each entry is checked by its owner, as a bank client checks his own statement. In quality management — a jump of about two sigma levels: a 40–50 % reserve is a process out of control, about 3 % is a controlled process; and all of this without extra inspectors.
+**What is known and what is not**
+19. What is formally written down is who stays to vote: the one who values his vote above the payment (013f). It is a statement with sketched proofs and named assumptions, awaiting an economist; the outcome of an election does not follow from it. There are no pilot data; a pilot is described but has not been run (048l).
+20. All numbers on exit shares, opponents, turnout and election outcomes in the repository are estimates and worked examples made at different times and at different sums; they differ between chapters. The protocol promises nobody victory in an election (048n).
+
+OBJECTIONS ALREADY ANSWERED - TITLES, IN THE OPPONENT'S WORDS
+Each is answered in four lines - what is true in it, the answer, where in detail, what is unknown - at https://docs.ab-exit.com/raw/en/01-introduction/001g-objections-index.md . Before stating an objection as new, find it in this list.
+- "This is vote-buying"
+- "Paying people not to vote is voter suppression"
+- "A tax on the poor: the rich man stays at the polls, the poor man sells his vote for pennies"
+- "Only the radicals, the fanatics and the union activists will remain"
+- "A death spiral: the worse the city does, the more people take the payment, the worse for the budget"
+- "Where is the money in the first year? That is hundreds of millions"
+- "The candidate promises people money if he is elected"
+- "A mayor cannot introduce this — the promise cannot be kept"
+- "It will already apply at this election: his supporters get an amplified vote"
+- "People will register only for the cheque" (US)
+- "Whoever refuses the money gets a ×2 / ×3 vote multiplier"
+- "The payment is $780 / 1/365 of the median / 1.5 % / 30,000 roubles"
+- "If 'against all' wins, the election is annulled and external administration follows"
+- "Cash loses at the ballot box: Switzerland 23 %, Alaska, …"
+- "Wanting the payment is not voting for the candidate"
+- "They will not come to the referendum: a free rider — the payment does not depend on turnout"
+- "The recipients will raise the percentage every cycle until the city is ruined"
+- "The protocol is against pensioners / wants to reduce the weight of old people's votes"
+- "People want to participate but are not allowed: non-participation is the result of barriers"
+- "The protocol calls for rallies / overthrows dictators / with it there would have been no war"
+- "Adopted nowhere, no data"
+- "A supermajority is needed / a complicated procedure / a council decision"
+- "It will destroy civic duty: democracy put up for auction"
+- "Someone's freedom not to vote for money infringes the rights of the rest"
+- "One who took the money loses rights" / "the choice can be reversed"
+- "A trust / a donor pays / there is a bonus for saving"
+- "This is populism: the people against the elite"
+- "The government will repeal the protocol as soon as it gets in its way"
+- "A payment from taxes is the producers' money handed to parasites" (the Objectivist)
+- "The protocol suppresses the votes of the poor and of minorities: they are paid not to come"
+- "The numbers on the site are made up"
+- "Those who left must be included: those who stayed are more apathetic and dumber"
+- "If it worked, it would have been introduced long ago; or someone invented it earlier and the government bought him"
+- "Serbia proved an autocrat can be removed without the protocol"
+- "The stayers are no better than the takers — merely more stubborn and more vain"
+- "There has been no pilot — so it is only a calculation, and people are not formulas"
+- "The thinking will leave first, as in voluntary redundancies; and campaigns will say 'don't take the money, go and vote'"
+- "Any candidate can be smeared with an unproven allegation — the hall will believe it, and only saints or good hiders will remain"
+- "There is no exchange rate of dollars for votes: money does not win elections"
+
+----------------------------------------
+Next part: https://docs.ab-exit.com/llms-core-6.txt

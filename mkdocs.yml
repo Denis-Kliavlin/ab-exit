@@ -66,6 +66,7 @@ plugins:
         - locale: en
           name: English
           build: true
+          copyright: 'Copyright &copy; 2026 Denis Klyavlin — CC BY-NC-SA 4.0 · <a href="https://docs.ab-exit.com/text/">plain-text versions of all chapters</a>'
           nav_translations:
             "Титульная страница": "Title Page"
             "I. Универсальная архитектура": "I. Universal Architecture"
@@ -617,4 +618,5 @@ extra:
       link: https://github.com/Denis-Kliavlin/ab-exit
 
 copyright: >
-  Copyright &copy; 2026 Denis Klyavlin — CC BY-NC-SA 4.0
+  Copyright &copy; 2026 Denis Klyavlin — CC BY-NC-SA 4.0 ·
+  <a href="https://docs.ab-exit.com/text/">текстовые версии всех глав</a>

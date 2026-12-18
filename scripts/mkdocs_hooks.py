@@ -11,7 +11,10 @@ What it writes into the built site (nothing in docs/ is touched):
   /raw/index.md, /raw/en/index.md   the table of contents with links to the raw files
   /raw/files.txt       every raw URL with its title, one per line
   /raw/BUILD.txt       build time and commit, to check that a reader fetched the live site
-and it appends the same build line to /llms.txt and /llms-core*.txt.
+  /text/index.html     an ordinary HTML page listing every raw file (a crawler follows HTML links)
+and it appends the same build line to /llms.txt and /llms-core*.txt, and adds the raw files,
+the llms files and /text/ to sitemap.xml: some assistants open only addresses that a search
+index already knows.
 
 In the copies, relative links are rewritten to absolute raw URLs (an assistant
 can open only an address it has seen written out), and every chapter except the
@@ -21,6 +24,8 @@ overrides/main.html, so the note has one source.
 Registered in mkdocs.yml under `hooks:`. Standard library only.
 """
 import datetime
+import gzip
+import html
 import os
 import posixpath
 import re
@@ -29,7 +34,75 @@ from pathlib import Path
 
 SITE = "https://docs.ab-exit.com/"
 LINK = re.compile(r"(\]\()<?([^)\s>]+)>?((?:\s+\"[^\"]*\")?\))")
-STAMPED = ("llms.txt", "llms-core.txt", "llms-core-ru.txt")
+SITEMAP_MARK = "<!-- plain-text copies for readers without a browser -->"
+ENTRY = [  # (file at the site root, Russian label, English label)
+    ("llms.txt", "карта для ИИ-читателя", "the map for an AI reader"),
+    ("llms-core-ru.txt", "ядро одним файлом, по-русски", "the core in one file, Russian"),
+    ("llms-core.txt", "ядро одним файлом, по-английски", "the core in one file, English"),
+    ("llms-core-ru-1.txt", "ядро частями по 5 КБ, по-русски (часть 1, дальше по ссылкам)", "the core in 5 KB parts, Russian (part 1, each links to the next)"),
+    ("llms-core-1.txt", "ядро частями по 5 КБ, по-английски", "the core in 5 KB parts, English"),
+    ("llms-full-ru.txt", "все действующие правила одним файлом, по-русски", "the complete current rules in one file, Russian"),
+    ("llms-full.txt", "все действующие правила одним файлом, по-английски", "the complete current rules in one file, English"),
+    ("raw/files.txt", "все адреса текстовых версий, по одному в строке", "every plain-text address, one per line"),
+]
+
+
+def _text_page(site, pages, build_line):
+    """An ordinary HTML page with a link to every raw file."""
+    def items(rows):
+        return "\n".join('<li><a href="%s">%s</a></li>' % (html.escape(u), html.escape(t)) for u, t in rows)
+    entry = "\n".join('<li><a href="%s%s">%s</a> — %s · %s</li>' % (SITE, f, f, html.escape(ru), html.escape(en))
+                      for f, ru, en in ENTRY if (site / f).is_file())
+    page = """<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AB-EXIT — текстовые версии всех глав · plain-text versions of all chapters</title>
+<meta name="description" content="Каждая глава AB-EXIT чистым текстом, без меню. Every chapter of AB-EXIT as plain text, with no navigation.">
+<link rel="canonical" href="%(site)stext/">
+<style>body{font:16px/1.55 system-ui,sans-serif;max-width:52rem;margin:2rem auto;padding:0 1rem;color:#1a1a1a;background:#fff}a{color:#0b57d0}li{margin:.25rem 0}h1{font-size:1.5rem}h2{margin-top:2rem}small{color:#666}@media(prefers-color-scheme:dark){body{background:#111;color:#e6e6e6}a{color:#8ab4f8}small{color:#999}}</style>
+</head>
+<body>
+<h1>AB-EXIT — текстовые версии всех глав</h1>
+<p>Каждая глава сайта <a href="%(site)s">docs.ab-exit.com</a> чистым текстом, без меню и оформления: для чтения с экрана, для печати и для ИИ-ассистентов, которые получают только начало страницы. Копии пересобираются из репозитория при каждом изменении.</p>
+<p lang="en">Every chapter of <a href="%(site)sen/">docs.ab-exit.com</a> as plain text, with no navigation or styling: for screen readers, for printing and for AI assistants that receive only the beginning of a page. The copies are rebuilt from the repository on every change.</p>
+<p><small>%(build)s</small></p>
+<h2>С чего начать · Start here</h2>
+<ul>
+%(entry)s
+</ul>
+<h2 id="ru">Все главы по-русски</h2>
+<ul>
+%(ru)s
+</ul>
+<h2 id="en" lang="en">All chapters in English</h2>
+<ul lang="en">
+%(en)s
+</ul>
+</body>
+</html>
+""" % {"site": SITE, "build": html.escape(build_line), "entry": entry, "ru": items(pages["ru"]), "en": items(pages["en"])}
+    out = site / "text" / "index.html"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(page, encoding="utf-8", newline="\n")
+
+
+def _sitemap(site, urls, day):
+    """Add the plain-text files to sitemap.xml (and its .gz)."""
+    f = site / "sitemap.xml"
+    if not f.is_file():
+        return 0
+    xml = f.read_text(encoding="utf-8")
+    if SITEMAP_MARK in xml or "</urlset>" not in xml:
+        return 0
+    block = "    " + SITEMAP_MARK + "\n" + "".join(
+        "    <url>\n        <loc>%s</loc>\n        <lastmod>%s</lastmod>\n    </url>\n" % (html.escape(u), day) for u in urls)
+    xml = xml.replace("</urlset>", block + "</urlset>")
+    f.write_text(xml, encoding="utf-8", newline="\n")
+    with gzip.GzipFile(filename=str(site / "sitemap.xml.gz"), mode="wb", mtime=0) as g:
+        g.write(xml.encode("utf-8"))
+    return len(urls)
 
 
 def _commit(root):
@@ -132,6 +205,7 @@ def on_post_build(config, **kwargs):
     ru_files = [s for s in sources if not s.endswith(".en.md")]
     en_files = {s[:-6] + ".md" for s in sources if s.endswith(".en.md")}
     listing = []
+    pages = {"ru": [], "en": []}
     count = {"ru": 0, "en": 0}
 
     for rel_ru in ru_files:
@@ -158,6 +232,7 @@ def on_post_build(config, **kwargs):
             dst.write_text(body, encoding="utf-8", newline="\n")
             count[lang] += 1
             listing.append("%sraw/%s\t%s" % (SITE, out_rel, _title(text, page_path)))
+            pages[lang].append((SITE + "raw/" + out_rel, _title(text, page_path)))
 
     (raw / "files.txt").write_text(
         "# AB-EXIT: every chapter as plain text. URL <tab> title. Russian first, English under raw/en/.\n"
@@ -165,11 +240,18 @@ def on_post_build(config, **kwargs):
         encoding="utf-8", newline="\n")
     build_line = "Build: %s · commit %s · chapters: %d ru, %d en" % (stamp_date, commit, count["ru"], count["en"])
     (raw / "BUILD.txt").write_text(build_line + "\n", encoding="utf-8", newline="\n")
-    for name in STAMPED:
-        f = site / name
+    stamped = [site / "llms.txt"] + sorted(site.glob("llms-core*.txt"))
+    for f in stamped:
         if f.is_file():
             text = f.read_text(encoding="utf-8").rstrip("\n")
             if "raw/BUILD.txt" in text[-400:]:
                 continue
             f.write_text(text + "\n\n---\n" + build_line + " · " + SITE + "raw/BUILD.txt\n", encoding="utf-8", newline="\n")
+    _text_page(site, pages, build_line)
+    in_map = [SITE + "text/"] + [SITE + f.name for f in stamped if f.is_file()]
+    in_map += [SITE + n for n in ("llms-full.txt", "llms-full-ru.txt", "protocol-facts.json", "raw/files.txt") if (site / n).is_file()]
+    in_map += [u for lang in ("ru", "en") for u, _ in pages[lang]]
+    added = _sitemap(site, in_map, stamp_date[:10])
+    if added:
+        print("mkdocs_hooks: %d plain-text addresses added to sitemap.xml" % added)
     print("mkdocs_hooks: raw tree written - %d ru, %d en, commit %s" % (count["ru"], count["en"], commit))

@@ -9,6 +9,7 @@ Longer versions, all plain text with no navigation:
 - the complete current rules with the charter and every answer in full: https://docs.ab-exit.com/llms-full.txt
 - every chapter of the repository: https://docs.ab-exit.com/raw/en/index.md (table of contents), https://docs.ab-exit.com/raw/files.txt (every address)
 - the two authoritative pages: https://docs.ab-exit.com/raw/en/01-introduction/001d-exact-answers.md and https://docs.ab-exit.com/raw/en/08-implementation/048m-charter.md
+- the same text in parts of about 5 KB, for a reader that is cut off early: https://docs.ab-exit.com/llms-core-1.txt (each part links to the next)
 
 WHAT IT IS, IN FIVE LINES
 - Before each election every eligible citizen chooses: A - vote, or B - take a payment and sit that election out.
