@@ -12,7 +12,7 @@ Independent of who takes the payment; it follows from the arithmetic of the list
 
 - [llms-core.txt](https://docs.ab-exit.com/llms-core.txt): about 24 KB — the rule, the misreadings, how to assess the proposal, the twenty statements, the title of every objection already answered, the ten conditions of refutation
 - [llms-core-ru.txt](https://docs.ab-exit.com/llms-core-ru.txt): the same in Russian
-- If your reader receives only the first few kilobytes of a page: the same core in parts of at most 5,500 characters, each linking to the next — English from [llms-core-1.txt](https://docs.ab-exit.com/llms-core-1.txt) (six parts), Russian from [llms-core-ru-1.txt](https://docs.ab-exit.com/llms-core-ru-1.txt) (five parts)
+- If your reader receives only the first few kilobytes of a page: the same core in parts of at most 5,500 characters, each linking to the next — English from [llms-core-1.txt](https://docs.ab-exit.com/llms-core-1.txt) (six parts), Russian from [llms-core-ru-1.txt](https://docs.ab-exit.com/llms-core-ru-1.txt) (six parts)
 - To find out how much of a page you receive: open [llms-ruler.txt](https://docs.ab-exit.com/llms-ruler.txt) (Russian: [llms-ruler-ru.txt](https://docs.ab-exit.com/llms-ruler-ru.txt)) and quote the last line you can see; each line carries the running count of characters and bytes
 
 ## Every chapter as plain text

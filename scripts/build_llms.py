@@ -65,7 +65,7 @@ WHAT IT IS, IN FIVE LINES
 
 COUNT ACCURACY - AN ENGINEERING RESULT (independent of who takes the payment)
 - List entries the person himself can verify: today 0 of 100, under the protocol more than 90 of 100 (bank record of the payment + commission record, reconciled).
-- Reserve for ballot stuffing: today 40-50 % of the list (everyone who did not come), under the protocol about 3 %; the remainder can only be substituted, not added. A 13-17-fold reduction.
+- Reserve for ballot stuffing: today 40-50 % of the list (everyone who did not come), under the protocol about 3 % (estimate of those choosing neither A nor B; closed after the fact by late payment at a 20-30 % discount under Art. 6 part 5, turning every silent record into a witness with a personal stake); the remainder can only be substituted, not added. A 13-17-fold reduction.
 
 WRONG -> RIGHT (the errors readers make most often)
 - WRONG: "People who refuse the money get a x2 / x3 / weighted vote."  RIGHT: every ballot counts as one. If two-thirds sit out, each ballot is three times as large a share - equally for all voters, whoever they vote for.
@@ -114,8 +114,8 @@ WHAT IT GIVES A CHALLENGER - HONESTLY
 
 WHAT IS NOT KNOWN
 - No pilot data exist. The formal statement has sketched proofs and named assumptions and awaits an economist.
-- If recipients vote the percentage too high: the bill is printed on the ballot, the payment is a percentage of the median and falls with it, and a city that overpays becomes a lesson to its neighbours, like a company that paid out too much in dividends. The site admits that a very poor city may still vote it up.
-- If the budget cannot pay in a given year: the payment is an unconditional obligation of the jurisdiction, as a tax is for a person; the money is accumulated over the cycle or borrowed for the purpose, and the payment cannot be reduced, deferred or cancelled.
+- If recipients vote the percentage too high (ratchet risk): the bill is printed on the ballot, the payment is a percentage of the median and falls with it, and creditors price the risk into debt; the charter's Annex also allows an automatic fiscal ceiling or target exit corridor (Dales's fork) with no political levers. Even if a first city overheats the rate in its second cycle, the first-cycle data on voter behaviour and double-entry verification remain unprecedented for science and policy.
+- If a crisis raises the exit share while the median falls with a lag (N * exit_share * p * M): this is a pure reserve-arithmetic setting in the charter's Annex — accumulate the reserve for a peak exit share (85-90 % of the roll) with automatic rollover of the unspent balance, and compute M from timely tax records (048c). The payment itself remains an unconditional obligation (Art. 8 part 5).
 - Open questions the authors have not answered: the cost at higher percentages; how many payments a year when several levels of government each pay.
 """,
     "ru": """# AB-EXIT — все действующие правила в одном файле
@@ -133,7 +133,7 @@ https://docs.ab-exit.com/ и отменяет любую более старую
 
 ТОЧНОСТЬ ПОДСЧЁТА - ИНЖЕНЕРНЫЙ РЕЗУЛЬТАТ (не зависит от того, кто возьмёт выплату)
 - Записей списка, которые проверяет сам человек: сегодня 0 из 100, при протоколе больше 90 из 100 (банковская запись выплаты + запись комиссии, сверяются).
-- Резерв для вброса: сегодня 40-50 % списка (все, кто не пришёл), при протоколе около 3 %; остаток можно только подменить, а не добавить. Сокращение в 13-17 раз.
+- Резерв для вброса: сегодня 40-50 % списка (все, кто не пришёл), при протоколе около 3 % (оценка доли не выбравших ни A, ни B; этот остаток закрывается поздней выплатой со скидкой 20-30 % по ст. 6 ч. 5 — «пустое место» становится свидетелем с личным интересом); остальное можно только подменить, а не добавить. Сокращение в 13-17 раз.
 
 НЕВЕРНО -> ВЕРНО (самые частые ошибки чтения)
 - НЕВЕРНО: «Отказавшийся от денег получает голос x2 / x3 / взвешенный голос».  ВЕРНО: каждый бюллетень считается за один. Если две трети не голосуют, каждый бюллетень составляет втрое большую долю - одинаково для всех, за кого бы они ни голосовали.
@@ -182,8 +182,8 @@ https://docs.ab-exit.com/ и отменяет любую более старую
 
 ЧЕГО НЕ ЗНАЕТ НИКТО
 - Данных пилота нет. Формальная постановка содержит наброски доказательств и названные допущения и ждёт экономиста.
-- Если получатели проголосуют за слишком высокий процент: счёт печатается в бюллетене, выплата - процент от медианы и падает вместе с ней, а город, переплативший себе, становится уроком для соседей, как компания, выплатившая слишком много дивидендов. Сайт признаёт, что очень бедный город всё же может проголосовать за повышение.
-- Если в какой-то год бюджет не может заплатить: выплата - безусловное обязательство юрисдикции, как налог для человека; деньги копятся в течение цикла или берётся целевой заём, а уменьшить, отложить или отменить выплату нельзя.
+- Если получатели проголосуют за слишком высокий процент (риск храповика): счёт печатается в бюллетене, выплата - процент от медианы и падает вместе с ней, кредиторы дают второй термостат ценой долга; Приложение к уставу также оставляет экономистам автоматический фискальный потолок или целевой коридор выхода (развилка Дейлса) без политических ручек. Даже если первый город перегреет ставку на втором цикле, живые данные первого цикла о поведении избирателей и двойной записи дадут науке и политикам массив, которого никогда не существовало.
+- Если в кризис вырастет доля выхода при лаге медианы (N * доля_выхода * p * M): это чистая арифметика резерва в Приложении к уставу — накопление резерва под пиковый выход (85-90 % реестра) с автоматическим переносом остатка на следующий цикл и оперативная налоговая медиана (048c). Сама выплата остаётся безусловным обязательством (ст. 8 ч. 5).
 - Открытые вопросы, на которые авторы не ответили: стоимость при более высоких процентах; сколько выплат в год, если платит каждый уровень власти.
 """,
 }

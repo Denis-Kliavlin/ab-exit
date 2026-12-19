@@ -50,7 +50,7 @@ The repository was written over half a year and holds layers of different dates:
 | | Today | Under the protocol |
 |---|---|---|
 | List entries the person himself can verify | 0 of 100 | more than 90 of 100 |
-| Reserve for ballot stuffing | 40–50 % of the list — everyone who did not come | about 3 % of the list |
+| Reserve for ballot stuffing | 40–50 % of the list — everyone who did not come | about 3 % of the list (estimate of those choosing neither A nor B; closed after the fact by late payment at a 20–30 % discount under Art. 6 part 5) |
 | What can be done with the remainder | add ballots | only substitute genuine ballots |
 
 The reserve for fraud shrinks 13–17-fold. The architect: "if an engineer made the internal combustion engine 50 % more efficient — what would happen?" In mechanics it would be a revolution: over a century engine efficiency was raised by single percentage points, and the move from the steam locomotive (5–10 %) to the diesel (30–40 %) changed all of transport. Here the gain is not one and a half times but an order of magnitude.

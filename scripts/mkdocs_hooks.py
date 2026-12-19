@@ -92,8 +92,18 @@ def _text_page(site, pages, build_line):
     """An ordinary HTML page with a link to every raw file."""
     def items(rows):
         return "\n".join('<li><a href="%s">%s</a></li>' % (html.escape(u), html.escape(t)) for u, t in rows)
-    entry = "\n".join('<li><a href="%s%s">%s</a> — %s · %s</li>' % (SITE, f, f, html.escape(ru), html.escape(en))
-                      for f, ru, en in ENTRY if (site / f).is_file())
+    entry_rows = [
+        '<li><a href="%s%s">%s</a> — %s · %s</li>' % (SITE, f, f, html.escape(ru), html.escape(en))
+        for f, ru, en in ENTRY if (site / f).is_file()
+    ]
+    for p in sorted(site.glob("llms-core-ru-[0-9]*.txt")) + sorted(site.glob("llms-core-[0-9]*.txt")):
+        if p.name in ("llms-core-ru-1.txt", "llms-core-1.txt"):
+            continue
+        is_ru = p.name.startswith("llms-core-ru-")
+        part_num = p.stem.rsplit("-", 1)[-1]
+        label = ("ядро по-русски, часть %s" % part_num) if is_ru else ("the core in English, part %s" % part_num)
+        entry_rows.append('<li><a href="%s%s">%s</a> — %s</li>' % (SITE, p.name, p.name, html.escape(label)))
+    entry = "\n".join(entry_rows)
     page = """<!doctype html>
 <html lang="ru">
 <head>

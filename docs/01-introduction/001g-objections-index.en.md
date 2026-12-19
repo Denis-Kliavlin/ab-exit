@@ -38,9 +38,10 @@
 
 ## "A death spiral: the worse the city does, the more people take the payment, the worse for the budget"
 
-**What is true:** in a crisis more people will take the payment — and that is the signal.
-**Answer:** the sign is the opposite. The payment is a percentage of the median: when the city's income falls, the payment falls with it, automatically. And a rise in the number taking it is not a flight from the budget but a counter that shows the authorities the price of their work before the election, while it can still be corrected. The city does badly without the protocol too; the difference is that under it this is visible in a number, not in rumours. The payment is an unconditional obligation, a tax in reverse (048m, Art. 8 part 5); bankrupt cities exist without it, and the comparison must be with the present order, not with an ideal.
-**In full:** [018 §34](../04-electoral-dynamics/018-three-epochs.md), [015b](../03-theory/015b-catharsis-spiral.md), [048m Arts. 2 and 8](../08-implementation/048m-charter.md).
+**What is true:** in a crisis, need can sharply raise the exit share, while the median M under Art. 2 part 1 reacts with a publication lag (up to 10–12 months, [057g](../09-other-countries/057g-ireland.md)); therefore total spending (N × exit share × p × M) can rise in a crisis year even as the unit cheque and tax revenues fall.
+**Answer:** this is a pure reserve-arithmetic problem, not a flaw in the rule. The protocol's invariant is simple: people see the result of the government's work in the payment automatically, and the government cannot distort it ([048m Art. 2](../08-implementation/048m-charter.md)). A cash crunch is closed by two settings in the charter's Annex, with zero political levers: (1) accumulating the reserve over the cycle for a peak exit share (85–90 % of the roll) with automatic rollover of the unspent balance into the next cycle; (2) computing M from timely tax-authority records (tens of days instead of a year, [048c](../10-usa/048c-data-timeline-us.md)). The rise in takers itself is a counter showing the authorities the price of their work before polling day, while it can still be corrected. Bankrupt cities exist without the protocol; the comparison must be with the present order, not with an ideal.
+**In full:** [018 §34](../04-electoral-dynamics/018-three-epochs.md), [015b](../03-theory/015b-catharsis-spiral.md), [037 §86.10](../07-manifesto/037-dalio-objection.md), [048c](../10-usa/048c-data-timeline-us.md), [048m Arts. 2, 8 and Annex](../08-implementation/048m-charter.md).
+**Unknown:** the exact elasticity of the exit share in an acute crisis — measured in a pilot ([040p item 6](../06-critique-arsenal/040p-how-to-refute.md)).
 
 ## "Where is the money in the first year? That is hundreds of millions"
 
@@ -113,9 +114,9 @@
 
 ## "The recipients will raise the percentage every cycle until the city is ruined"
 
-**What is true:** the risk is real; in a very poor city a rise will pass.
-**Answer:** the bill stands on the ballot beside the question; the payment falls with the median they themselves have lowered; the percentage can be changed no more than once a cycle; and a bankrupt city is a lesson to its neighbours, not the norm. A corporation that paid out too much in dividends is the same case.
-**In full:** [018 §34](../04-electoral-dynamics/018-three-epochs.md), [048m Arts. 2 and 15](../08-implementation/048m-charter.md).
+**What is true:** the ratchet risk is real — raising the percentage by referendum is psychologically easier than cutting it, and in a very poor city a rise will pass.
+**Answer:** the bill stands on the ballot beside the question; the payment falls with the median they themselves have lowered; the percentage can be changed no more than once a cycle; and creditors add a second thermostat through the price of debt ([048k §3, decision 13](../08-implementation/048k-charter-inventory.md)). For jurisdictions wanting built-in insurance (especially a first pilot), the charter's Annex leaves experts a non-political setting: an automatic fiscal ceiling or a target exit corridor instead of a fixed p (Dales's fork, [048m, Annex](../08-implementation/048m-charter.md)). And even if a first pioneer city overheats the rate in its second cycle, that outcome still hands political science and breakthrough-seeking politicians an unprecedented dataset on voter behaviour, screening and double-entry verification under previously unseen conditions — the world calibrates the safety valve rather than abandoning the principle.
+**In full:** [018 §34](../04-electoral-dynamics/018-three-epochs.md), [006b §6](../02-history/006b-predecessors-and-gaps.md), [048m Arts. 2, 15 and Annex](../08-implementation/048m-charter.md).
 
 ## "The protocol is against pensioners / wants to reduce the weight of old people's votes"
 
@@ -325,6 +326,20 @@
 **Answer:** D is the only spending without an agent's mark-up: of 100 roubles about 99.6 reach the person (benchmark — Social Security, administration 0.4 %), while through procurement 5 to 100 roubles do (the lamp and the traffic light, 019h). The "apathetic" person with D leaves the hall himself and gets his share without an intermediary; the angry, who were always against ×10, stop drowning and vote with weight ×2 (the architect's moves: "The parasite lives off the absence of counteraction from the apathetic"; "They are always equally angry, but they drown in the apathetic"). And D gives a ruler: any programme can be compared with "give this money to people directly", transport with a taxi trip.
 **Where in detail:** [019h §8–9](../04-electoral-dynamics/019h-lamp-and-taxi-test.md), [015c §6](../03-theory/015c-sign-change.md).
 **What is unknown:** how leaky procurement is in a given country — a measurement on contracts; the cost of administering D at the first launch — an estimate of 1–5 %.
+
+## "The active 30 % will gut public hospitals, schools and transit and move to private clinics and schools"
+
+**What is true:** unlike sound currency and courts, public healthcare, schools and transit are divisible services; the top 10 % can indeed switch to private providers, so the argument that "public goods are non-excludable" does not by itself close this attack.
+**Answer:** two other limits hold. First, the composition of the core: the active 25–30 % are not a handful of billionaires but predominantly the working middle class (families with children, mortgage holders, small businesses) who use public schools, hospitals and infrastructure themselves. Second, the open door of return ([048m Art. 5](../08-implementation/048m-charter.md)): surgery or private tuition costs an order of magnitude more than D; as soon as a government cuts basic services by more than D, the value of voting immediately outweighs the cheque for those who stepped out — at the next cycle they return and vote that government out. The baseline is the present system, where hospitals and schools already decay under populists with a full hall.
+**Where in detail:** [048m Arts. 5 and 14](../08-implementation/048m-charter.md), [034b](../07-manifesto/034b-corporate-analogies.md), [040aw](../06-critique-arsenal/040aw-gilens-page.md).
+**What is unknown:** the exact cut threshold that triggers mass return and the middle-class share inside the core — measured in a pilot ([040p items 1–2](../06-critique-arsenal/040p-how-to-refute.md)).
+
+## "The bank statement for payment B becomes a receipt for reverse coercion: a boss forces disloyal staff to take the money and not vote"
+
+**What is true:** status B is provable by a bank statement, switching from B back to A within one election was removed (Art. 5 part 2), and in a smaller voting pool one removed opponent shifts shares more — in targeted groups (a specific firm or university) the risk is real.
+**Answer:** compare with the system in force, not with an ideal. Forced abstention is already possible and verifiable today (from voter-turnout rolls), free to the coercer and unpaid to the victim; shifting coercion from "vote for me (+1)" to "step out (0)" halves the vote shift. Dependent workers mostly take D voluntarily anyway, while a blanket order "everyone take B" removes the coercer's own supporters too. Precinct anomalies are caught by the daily counter with financial-flow audits of the coercer (Art. 9, Art. 11 part 3), and coerced citizens have instant notification, challenge and a conditional ballot (Art. 11 part 1).
+**Where in detail:** [048h §6 and §8](../08-implementation/048h-secrecy-verifiability-coercion.md), [048m Arts. 9 and 11](../08-implementation/048m-charter.md), [040p items 4–5](../06-critique-arsenal/040p-how-to-refute.md).
+**What is unknown:** the size of the group "dependent on a boss yet willing to refuse D on principle" and the scale of targeted coercion — measured by precinct anomalies in a pilot ([040p item 4](../06-critique-arsenal/040p-how-to-refute.md)).
 
 ## Weak point
 

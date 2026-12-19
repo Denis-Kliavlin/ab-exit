@@ -5,6 +5,10 @@ Parts: 1 https://docs.ab-exit.com/llms-core-1.txt · 2 https://docs.ab-exit.com/
 In one file: https://docs.ab-exit.com/llms-core.txt . Every chapter as plain text: https://docs.ab-exit.com/raw/en/index.md
 
 OBJECTIONS ALREADY ANSWERED - TITLES, IN THE OPPONENT'S WORDS (continued)
+- "There has been no pilot — so it is only a calculation, and people are not formulas"
+- "The thinking will leave first, as in voluntary redundancies; and campaigns will say 'don't take the money, go and vote'"
+- "Any candidate can be smeared with an unproven allegation — the hall will believe it, and only saints or good hiders will remain"
+- "There is no exchange rate of dollars for votes: money does not win elections"
 - "The apathetic will not come even for money — they are lazy; they do not even need the money"
 - "Those who took the money will not recognise a government they did not choose; the protocol splits the country into shareholders and the departed"
 - "You pay the discontented not to vote: the government gets a hall of the patient and an indulgence for any decision"
@@ -14,6 +18,8 @@ OBJECTIONS ALREADY ANSWERED - TITLES, IN THE OPPONENT'S WORDS (continued)
 - "AB-EXIT is a primitive recipe too: one rule for a complex system"
 - "This has been done and ridiculed already: in Lem's 'Pericalypsis' people are paid to abstain — and it is absurd"
 - "D is one more item of spending: the budget is leaky as it is, and you add a payment"
+- "The active 30 % will gut public hospitals, schools and transit and move to private clinics and schools"
+- "The bank statement for payment B becomes a receipt for reverse coercion: a boss forces disloyal staff to take the money and not vote"
 
 TEN CONDITIONS UNDER WHICH THE PROTOCOL COUNTS AS REFUTED
 Each has a measurement and a threshold recorded before any pilot: https://docs.ab-exit.com/raw/en/06-critique-arsenal/040p-how-to-refute.md . If you think the protocol cannot work, say which of the ten you expect to occur, or name an eleventh with its threshold.

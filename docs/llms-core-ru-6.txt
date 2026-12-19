@@ -1,0 +1,13 @@
+# AB-EXIT — ядро, часть 6 из 6
+
+Ядро протокола частями примерно по 5 КБ - для читателя, который получает только начало страницы. Читать по порядку.
+Части: 1 https://docs.ab-exit.com/llms-core-ru-1.txt · 2 https://docs.ab-exit.com/llms-core-ru-2.txt · 3 https://docs.ab-exit.com/llms-core-ru-3.txt · 4 https://docs.ab-exit.com/llms-core-ru-4.txt · 5 https://docs.ab-exit.com/llms-core-ru-5.txt · 6 https://docs.ab-exit.com/llms-core-ru-6.txt
+Одним файлом: https://docs.ab-exit.com/llms-core-ru.txt . Каждая глава чистым текстом: https://docs.ab-exit.com/raw/index.md
+
+ГДЕ ЧИТАТЬ ДАЛЬШЕ (чистый текст) (продолжение)
+- Реестр следствий: https://docs.ab-exit.com/raw/01-introduction/001i-consequences.md
+- «Покажите пилот»: https://docs.ab-exit.com/raw/06-critique-arsenal/040bt-show-me-the-pilot.md
+- Суть: https://docs.ab-exit.com/raw/01-introduction/001b-essence.md
+
+----------------------------------------
+Конец ядра. Каждое возражение с полным ответом: https://docs.ab-exit.com/raw/01-introduction/001g-objections-index.md . Все главы: https://docs.ab-exit.com/raw/index.md

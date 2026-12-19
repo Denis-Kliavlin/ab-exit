@@ -5,6 +5,7 @@ Parts: 1 https://docs.ab-exit.com/llms-core-1.txt · 2 https://docs.ab-exit.com/
 In one file: https://docs.ab-exit.com/llms-core.txt . Every chapter as plain text: https://docs.ab-exit.com/raw/en/index.md
 
 THE TWENTY STATEMENTS (continued)
+The reserve for fraud shrinks 13–17-fold. The architect: "if an engineer made the internal combustion engine 50 % more efficient — what would happen?" In mechanics it would be a revolution: over a century engine efficiency was raised by single percentage points, and the move from the steam locomotive (5–10 %) to the diesel (30–40 %) changed all of transport. Here the gain is not one and a half times but an order of magnitude.
 What such a change of control is called. In accounting — the move from single to double entry: Pacioli in 1494 described the practice that made banks and audit possible; elections today are kept in single entry, the protocol adds a second — the bank register of payments — and reconciliation. In audit — the move from sample checks to full coverage and from after-the-fact control to control by design: each entry is checked by its owner, as a bank client checks his own statement. In quality management — a jump of about two sigma levels: a 40–50 % reserve is a process out of control, about 3 % is a controlled process; and all of this without extra inspectors.
 **What is known and what is not**
 19. What is formally written down is who stays to vote: the one who values his vote above the payment (013f). It is a statement with sketched proofs and named assumptions, awaiting an economist; the outcome of an election does not follow from it. There are no pilot data; a pilot is described but has not been run (048l).
@@ -47,10 +48,6 @@ Each is answered in four lines - what is true in it, the answer, where in detail
 - "If it worked, it would have been introduced long ago; or someone invented it earlier and the government bought him"
 - "Serbia proved an autocrat can be removed without the protocol"
 - "The stayers are no better than the takers — merely more stubborn and more vain"
-- "There has been no pilot — so it is only a calculation, and people are not formulas"
-- "The thinking will leave first, as in voluntary redundancies; and campaigns will say 'don't take the money, go and vote'"
-- "Any candidate can be smeared with an unproven allegation — the hall will believe it, and only saints or good hiders will remain"
-- "There is no exchange rate of dollars for votes: money does not win elections"
 
 ----------------------------------------
 Next part: https://docs.ab-exit.com/llms-core-6.txt

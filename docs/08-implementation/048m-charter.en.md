@@ -190,6 +190,8 @@ The charter does not decide these; the experts and the jurisdiction's referendum
 | The court's time limit | how many days for the six disputes of Article 12 | lawyers |
 | An election not held on time | how and to whom to pay (Article 6) | lawyers and economists |
 | Composition of the formula | whether a household coefficient or another multiplier is needed inside the percentage | economists |
+| Reserve for crisis exit | what peak exit share to accumulate the reserve for over the cycle (benchmark: 85–90 % of the roll with automatic rollover of the unspent balance into the next cycle, so a crisis jump in exit share causes no cash crunch) | financiers and economists |
+| Median lag and rate safeguard | shortening the publication lag of M from tax records (Art. 2 part 2; 048c) and whether to include an automatic fiscal ceiling or target exit corridor (Dales's fork) with no political levers | economists |
 
 ## What did not enter the charter and why
 
@@ -243,7 +245,7 @@ An independent AI reader in the role of counsel to an election commission read t
 
 ## Weak point
 
-The text is assembled from norms written as arguments, and a country's lawyer will rewrite every article for his own legal system; the draft tests completeness, not wording. The twelve rows of the annex are blank spaces the first critic will name, and the thresholds of Articles 10 and 11 have nowhere to come from before the pilot. Article 1 forbids replacing the core with a parameter, but it cannot itself settle a dispute over what the core is: the court under Article 12 will, and the court is the last to benefit from the protocol (048j §3). 🟡
+The text is assembled from norms written as arguments, and a country's lawyer will rewrite every article for his own legal system; the draft tests completeness, not wording. The fourteen rows of the annex are blank spaces the first critic will name, and the thresholds of Articles 10 and 11 have nowhere to come from before the pilot. Article 1 forbids replacing the core with a parameter, but it cannot itself settle a dispute over what the core is: the court under Article 12 will, and the court is the last to benefit from the protocol (048j §3). 🟡
 
 ---
 
