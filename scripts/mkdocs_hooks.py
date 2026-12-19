@@ -12,6 +12,9 @@ What it writes into the built site (nothing in docs/ is touched):
   /raw/files.txt       every raw URL with its title, one per line
   /raw/BUILD.txt       build time and commit, to check that a reader fetched the live site
   /text/index.html     an ordinary HTML page listing every raw file (a crawler follows HTML links)
+  /download/ab-exit-ru.zip, /download/ab-exit-en.zip   the whole current text as ten volumes in
+                       one archive, for an assistant that reads attached files (and the volumes
+                       themselves, /download/ab-exit-<lang>-NN.md)
 and it appends the same build line to /llms.txt and /llms-core*.txt, and adds the raw files,
 the llms files and /text/ to sitemap.xml: some assistants open only addresses that a search
 index already knows.
@@ -30,6 +33,7 @@ import os
 import posixpath
 import re
 import subprocess
+import zipfile
 from pathlib import Path
 
 SITE = "https://docs.ab-exit.com/"
@@ -44,7 +48,44 @@ ENTRY = [  # (file at the site root, Russian label, English label)
     ("llms-full-ru.txt", "все действующие правила одним файлом, по-русски", "the complete current rules in one file, Russian"),
     ("llms-full.txt", "все действующие правила одним файлом, по-английски", "the complete current rules in one file, English"),
     ("raw/files.txt", "все адреса текстовых версий, по одному в строке", "every plain-text address, one per line"),
+    ("download/ab-exit-ru.zip", "весь текущий текст по-русски: десять томов в одном архиве, чтобы прикрепить к чату ассистента", "the whole current text in Russian: ten volumes in one archive, to attach to an assistant's chat"),
+    ("download/ab-exit-en.zip", "весь текущий текст по-английски: десять томов в одном архиве", "the whole current text in English: ten volumes in one archive"),
 ]
+VOLUMES = 10
+VOL = {
+    "ru": ("# AB-EXIT — том %d из %d", "В этом томе", "ФАЙЛ", "Весь текущий текст AB-EXIT десятью томами; собирается из репозитория при каждом изменении."),
+    "en": ("# AB-EXIT — volume %d of %d", "In this volume", "FILE", "The whole current text of AB-EXIT in ten volumes; rebuilt from the repository on every change."),
+}
+
+
+def _volumes(site, items, lang, build_line, notice):
+    """The whole text as at most VOLUMES files plus one zip of them."""
+    items = sorted(items, key=lambda it: (0 if it[0] == "index.md" else 1, it[0]))
+    total = sum(len(it[2]) for it in items) or 1
+    vols, done = [[] for _ in range(VOLUMES)], 0
+    for it in items:
+        vols[min(VOLUMES - 1, int(done * VOLUMES / total))].append(it)
+        done += len(it[2])
+    vols = [v for v in vols if v]
+    title, inside, file_word, about = VOL[lang]
+    out = site / "download"
+    out.mkdir(parents=True, exist_ok=True)
+    names = []
+    bar = "=" * 72
+    for k, vol in enumerate(vols, 1):
+        head = [title % (k, len(vols)), "", "> " + about, "> " + build_line + " · " + SITE, ">", notice, "", inside + ":"]
+        head += ["- %s — %s" % (rel, t) for rel, t, _ in vol]
+        body = []
+        for rel, t, text in vol:
+            page = SITE + ("en/" if lang == "en" else "") + ("" if rel == "index.md" else rel[:-3] + "/")
+            body += ["", bar, "%s: %s · %s" % (file_word, rel, page), bar, "", text.rstrip("\n")]
+        name = "ab-exit-%s-%02d.md" % (lang, k)
+        (out / name).write_text("\n".join(head + body) + "\n", encoding="utf-8", newline="\n")
+        names.append(name)
+    with zipfile.ZipFile(out / ("ab-exit-%s.zip" % lang), "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
+        for name in names:
+            z.write(out / name, name)
+    return len(names)
 
 
 def _text_page(site, pages, build_line):
@@ -206,6 +247,7 @@ def on_post_build(config, **kwargs):
     en_files = {s[:-6] + ".md" for s in sources if s.endswith(".en.md")}
     listing = []
     pages = {"ru": [], "en": []}
+    bundle = {"ru": [], "en": []}
     count = {"ru": 0, "en": 0}
 
     for rel_ru in ru_files:
@@ -233,6 +275,7 @@ def on_post_build(config, **kwargs):
             count[lang] += 1
             listing.append("%sraw/%s\t%s" % (SITE, out_rel, _title(text, page_path)))
             pages[lang].append((SITE + "raw/" + out_rel, _title(text, page_path)))
+            bundle[lang].append((rel_ru, _title(text, page_path), text))
 
     (raw / "files.txt").write_text(
         "# AB-EXIT: every chapter as plain text. URL <tab> title. Russian first, English under raw/en/.\n"
@@ -247,6 +290,9 @@ def on_post_build(config, **kwargs):
             if "raw/BUILD.txt" in text[-400:]:
                 continue
             f.write_text(text + "\n\n---\n" + build_line + " · " + SITE + "raw/BUILD.txt\n", encoding="utf-8", newline="\n")
+    for lang in ("ru", "en"):
+        n = _volumes(site, bundle[lang], lang, build_line, notices[lang])
+        print("mkdocs_hooks: %s - %d volumes and a zip in /download/" % (lang, n))
     _text_page(site, pages, build_line)
     in_map = [SITE + "text/"] + [SITE + f.name for f in stamped if f.is_file()]
     in_map += [SITE + n for n in ("llms-full.txt", "llms-full-ru.txt", "protocol-facts.json", "raw/files.txt") if (site / n).is_file()]

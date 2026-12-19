@@ -1,0 +1,48 @@
+name: Publish reading branches
+
+# Keeps the branches read-ru and read-en equal to the current text of main:
+# only the chapters in force, one language per branch, for an assistant that
+# imports a repository by its address. See scripts/publish_read_branches.py.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'docs/**'
+      - 'mkdocs.yml'
+      - 'overrides/**'
+      - 'scripts/**'
+      - 'requirements.txt'
+      - '.github/workflows/read-branches.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: "read-branches"
+  cancel-in-progress: true
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Build the site (writes site/raw/)
+        run: mkdocs build
+
+      - name: Publish read-ru and read-en
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/publish_read_branches.py
