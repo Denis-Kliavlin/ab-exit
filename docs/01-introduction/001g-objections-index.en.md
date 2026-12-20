@@ -341,6 +341,13 @@
 **Where in detail:** [048h §6 and §8](../08-implementation/048h-secrecy-verifiability-coercion.md), [048m Arts. 9 and 11](../08-implementation/048m-charter.md), [040p items 4–5](../06-critique-arsenal/040p-how-to-refute.md).
 **What is unknown:** the size of the group "dependent on a boss yet willing to refuse D on principle" and the scale of targeted coercion — measured by precinct anomalies in a pilot ([040p item 4](../06-critique-arsenal/040p-how-to-refute.md)).
 
+## "What about phantom voters ('dead souls')? The authorities will invent phantoms and steal both votes and payments"
+
+**What is true:** purely fictitious entries in the roll are not eliminated by commission reconciliation alone if the roll was never cleaned.
+**Answer:** compare with the system in force, where phantoms are free and leave no financial trace. Under the protocol defence runs in three layers, and detecting a phantom costs far less than creating one: (1) biometric roll cleaning costs €5–7 per voter per cycle (precedent: Togo removed 1 million ghost voters before elections; identity checks cost ~$0.33), risk-limiting audits (RLA) cost $0.65–$4 per ballot, whereas buying a vote costs €15–150 (Moldova 2024–2025 empirical data: ~€200M, 1–2 % of GDP); (2) paying D creates a direct financial trail — a phantom without genuine tax residency and bank history is caught by treasury–tax reconciliation (Art. 2 part 2, Art. 4); (3) for real voters "did not show up" stops being free cover — every omitted or suppressed voter holds a financial claim for late payment at a discount (Art. 6 part 5).
+**Where in detail:** [048f](../08-implementation/048f-double-entry-elections.md), [048i](../08-implementation/048i-three-channels-parallel-count.md), [048m Arts. 4, 6, 10](../08-implementation/048m-charter.md).
+**What is unknown:** the exact cost of fabricating a full phantom identity with tax history in a given country (verified by a roll audit before launch).
+
 ## Weak point
 
 The index closes the objections that have already been met; a new objection gets here only after someone has raised it. The answers are short on purpose and lose the caveats that stand in the long chapters; when they disagree the long chapter is right, and when chapters disagree, 1d and the charter. And the three "unknowns" on this page — selection by income, transfer of votes to the candidate, the loan in the US — the index does not close: the first two wait for a pilot and a poll, the third for a lawyer.

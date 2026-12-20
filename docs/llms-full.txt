@@ -6,10 +6,10 @@ file in the GitHub repository's `en/`, `ru/` and `v6.53*` archive.
 
 WHAT IT IS, IN FIVE LINES
 - Before each election every eligible citizen chooses: A - vote, or B - take a payment and sit that election out.
-- The payment is a percentage of the jurisdiction's median income, set by referendum. There is no fixed sum.
-- One ballot is one vote. There is no multiplier in the count for anyone. The vote is nevertheless amplified: the more people step out, the larger the share each ballot cast makes up - by how much is not known in advance.
+- The payment is a percentage of the jurisdiction's median income, set by referendum and computed by the tax authority from its own tax base (Art. 2 part 2: understating the median understates tax revenues). There is no fixed sum.
+- One ballot is one vote. There is no multiplier in the count for anyone. The vote is amplified only by negative feedback (strategic substitutes): as more people exit into B, each remaining ballot's share 1/(N - M) grows, pulling others into A rather than B (unique static equilibrium, not bistability).
 - The jurisdiction's budget pays under law. A candidate or party never pays voters.
-- Only a referendum of all citizens can introduce, change or repeal the rule. It promises nobody an election victory.
+- Only a referendum open to all citizens (simple majority of those voting, no quorum) can introduce, change or repeal the rule. It promises nobody an election victory.
 
 COUNT ACCURACY - AN ENGINEERING RESULT (independent of who takes the payment)
 - List entries the person himself can verify: today 0 of 100, under the protocol more than 90 of 100 (bank record of the payment + commission record, reconciled).
@@ -80,7 +80,7 @@ PART 1. TWENTY STATEMENTS AND THE GAME-THEORY READING
 
 **The money**
 
-6. There is no fixed sum. The size of the payment is a percentage of the jurisdiction's median income (Art. 2). The median is taken over the last twelve months for which data have been published, that is, the percentage is counted from an annual quantity. Examples in other chapters range from four working days to a month's earnings; that is a matter for debate, not a norm. There is one guide: the payment should be desirable to 40–50 % of the population (Art. 3).
+6. There is no fixed sum. The size of the payment is a percentage of the jurisdiction's median income (Art. 2). The median is taken over the last twelve months for which data have been published, that is, the percentage is counted from an annual quantity; it is computed by the body that collects taxes on income, from the same tax base and method (opposite interest: understating the median means understating its own tax base; Art. 2 part 2). Examples in other chapters range from four working days to a month's earnings; that is a matter for debate, not a norm. There is one guide: the payment should be desirable to 40–50 % of the population (Art. 3).
 7. The percentage is set by referendum after open debate and changed no more than once per cycle (Art. 3).
 8. The jurisdiction's budget pays, under law. A candidate, a party or a private person never pays voters (Art. 1, 2).
 9. Whether from a budget line or a separate fund is for the country to decide; the protocol does not prescribe it (annex to 048m). The cost per cycle equals the percentage multiplied by the median and by the number who took the payment. "1–2 % of the budget" in early chapters was computed at a small percentage and does not apply to higher ones. The payment is an unconditional obligation: the money for it is accumulated over the cycle, and where it falls short a loan is raised for the purpose; it cannot be reduced, deferred or cancelled for lack of funds (Art. 8).
@@ -95,7 +95,7 @@ PART 1. TWENTY STATEMENTS AND THE GAME-THEORY READING
 
 **Introduction and amendment**
 
-15. The protocol is introduced and repealed only by a referendum in which all citizens take part, including those who take the payment. It is neither introduced nor altered by decree or by a decision of an elected body (Art. 14).
+15. The protocol is introduced, altered and repealed only by a referendum open to all citizens (including those who take the payment), by a simple majority of those voting, with no turnout threshold and no quorum. It is neither introduced nor altered by decree or by a decision of an elected body (Art. 14).
 16. Payment for turnout, for a vote, or for a vote of a particular content is prohibited by the protocol (Art. 1).
 
 **Verification**
@@ -126,7 +126,7 @@ Added 02.10.2026: models are often asked "what would game theory say" and answer
 
 - **The genre.** Mechanism design: screening by self-selection. Everyone is offered the same menu — a vote or a payment — and each person reveals which he values more.
 - **The voter's decision is a threshold, not a dominant strategy.** The one who values his vote above the payment and the cost of taking part stays to vote; the one who values it below takes the payment. Nobody has a dominant strategy (013f §3b).
-- **The feedback.** The more people exit, the larger the share each remaining vote represents, and the more people come back. Hence one stable exit share for a given payment — a fixed point, not a collapse.
+- **The feedback is negative (strategic substitutes, not complementarity).** The more people exit into B, the larger the share 1/(N − M) each remaining vote represents, and the more other people return to **A** rather than joining B. Hence in the static model the equilibrium is unique — a fixed point, not bistability and not a collapse (013f, Theorem 2). "Capping the denominator by law" under one ballot = one vote is arithmetically impossible without stuffing fictitious ballots. Any psychological herd cascade from the daily counter (against the rising vote share) is tested empirically as the 11th refuter in 040p.
 - **What is screened out.** Not "the poor" and not "the stupid", but those to whom the outcome of this election matters less than the payment — including votes brought in by an incumbent's machine.
 - **Who pays.** The budget, by rule. A candidate in this game is neither buyer nor seller; the word "arbitrage" does not fit, because it presupposes someone who buys some and sells to others.
 - **Neither arbitrage nor deception.** The architect: "this is magic above arbitrage; it is pure mathematics, not deception". There is no middleman earning on a price difference; both sides get what they wanted because the rule itself changes. Nor is there a hidden part: the share of a vote, the total of payments and the limit on the number of ballots can be recalculated by anyone (048n).
@@ -257,7 +257,7 @@ The electoral cycle is the one established in the jurisdiction. Each level of go
 
 ### Article 14. Two levels of decision
 
-1. On the charter — its introduction, repeal, the percentage and any provision of the core — all citizens decide by referendum, including those who chose B. No quorum is set.
+1. On the charter — its introduction, repeal, the percentage and any provision of the core — citizens decide at a general referendum (open to all, including those who chose B) by a simple majority of those voting. No quorum is set.
 2. Those who govern are elected by those voting in the given election.
 3. Elected bodies may not introduce, repeal or alter the charter, the size of the payment, the circle of recipients or the procedure of choice.
 4. The charter does not alter the procedure of other referendums or the allocation of seats.
@@ -290,12 +290,13 @@ The charter does not decide these; the experts and the jurisdiction's referendum
 | Legal route | the legal form in which the referendum is held and its result enacted — a law or a constitutional amendment; a private referendum without legal force as a preliminary step (08/045, 07/035) | lawyers |
 | The loan and priority | whether local law permits a loan for the payment, and what rank the payment holds among obligations if the jurisdiction is insolvent (Article 8, paragraph 5) | lawyers and financiers |
 | Source of the early premium | whether the discount on late payments covers it, and when (Article 6) | financiers |
-| Thresholds of Articles 10 and 11 | channel divergence, anomaly | from the pilot (048l) |
+| Thresholds of Articles 10 and 11 | channel divergence [x] (keeping register reconciliation after a paper re-vote against channel sabotage), anomaly | from the pilot (048l) |
 | The court's time limit | how many days for the six disputes of Article 12 | lawyers |
 | An election not held on time | how and to whom to pay (Article 6) | lawyers and economists |
 | Composition of the formula | whether a household coefficient or another multiplier is needed inside the percentage | economists |
-| Reserve for crisis exit | what peak exit share to accumulate the reserve for over the cycle (benchmark: 85–90 % of the roll with automatic rollover of the unspent balance into the next cycle, so a crisis jump in exit share causes no cash crunch) | financiers and economists |
+| Reserve for crisis exit | what peak exit share to accumulate the reserve for over the cycle (benchmark: 85–90 % of the roll with automatic rollover of the unspent balance into the next cycle and legal ring-fencing in a dedicated escrow/fund so politicians cannot spend it between cycles) | financiers and economists |
 | Median lag and rate safeguard | shortening the publication lag of M from tax records (Art. 2 part 2; 048c) and whether to include an automatic fiscal ceiling or target exit corridor (Dales's fork) with no political levers | economists |
+| Roll cleaning and referendum audit | biometric cleaning of phantom entries + risk-limiting audit (€5–7 per cycle vs €15–150 phantom cost) and precautionary open precinct balance on referendums altering p | engineers and auditors |
 
 ========================================================================
 PART 3. A CANDIDATE'S TEN QUESTIONS
@@ -931,6 +932,13 @@ PART 4. INDEX OF OBJECTIONS - EACH IN THE OPPONENT'S WORDS
 **Answer:** compare with the system in force, not with an ideal. Forced abstention is already possible and verifiable today (from voter-turnout rolls), free to the coercer and unpaid to the victim; shifting coercion from "vote for me (+1)" to "step out (0)" halves the vote shift. Dependent workers mostly take D voluntarily anyway, while a blanket order "everyone take B" removes the coercer's own supporters too. Precinct anomalies are caught by the daily counter with financial-flow audits of the coercer (Art. 9, Art. 11 part 3), and coerced citizens have instant notification, challenge and a conditional ballot (Art. 11 part 1).
 **Where in detail:** [048h §6 and §8](../08-implementation/048h-secrecy-verifiability-coercion.md), [048m Arts. 9 and 11](../08-implementation/048m-charter.md), [040p items 4–5](../06-critique-arsenal/040p-how-to-refute.md).
 **What is unknown:** the size of the group "dependent on a boss yet willing to refuse D on principle" and the scale of targeted coercion — measured by precinct anomalies in a pilot ([040p item 4](../06-critique-arsenal/040p-how-to-refute.md)).
+
+## "What about phantom voters ('dead souls')? The authorities will invent phantoms and steal both votes and payments"
+
+**What is true:** purely fictitious entries in the roll are not eliminated by commission reconciliation alone if the roll was never cleaned.
+**Answer:** compare with the system in force, where phantoms are free and leave no financial trace. Under the protocol defence runs in three layers, and detecting a phantom costs far less than creating one: (1) biometric roll cleaning costs €5–7 per voter per cycle (precedent: Togo removed 1 million ghost voters before elections; identity checks cost ~$0.33), risk-limiting audits (RLA) cost $0.65–$4 per ballot, whereas buying a vote costs €15–150 (Moldova 2024–2025 empirical data: ~€200M, 1–2 % of GDP); (2) paying D creates a direct financial trail — a phantom without genuine tax residency and bank history is caught by treasury–tax reconciliation (Art. 2 part 2, Art. 4); (3) for real voters "did not show up" stops being free cover — every omitted or suppressed voter holds a financial claim for late payment at a discount (Art. 6 part 5).
+**Where in detail:** [048f](../08-implementation/048f-double-entry-elections.md), [048i](../08-implementation/048i-three-channels-parallel-count.md), [048m Arts. 4, 6, 10](../08-implementation/048m-charter.md).
+**What is unknown:** the exact cost of fabricating a full phantom identity with tax history in a given country (verified by a roll audit before launch).
 
 ========================================================================
 PART 5. GLOSSARY - TERMS ARE STATES AND ECONOMIC TERMS, NOT JUDGEMENTS

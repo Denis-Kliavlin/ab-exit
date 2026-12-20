@@ -20,9 +20,10 @@ OBJECTIONS ALREADY ANSWERED - TITLES, IN THE OPPONENT'S WORDS (continued)
 - "D is one more item of spending: the budget is leaky as it is, and you add a payment"
 - "The active 30 % will gut public hospitals, schools and transit and move to private clinics and schools"
 - "The bank statement for payment B becomes a receipt for reverse coercion: a boss forces disloyal staff to take the money and not vote"
+- "What about phantom voters ('dead souls')? The authorities will invent phantoms and steal both votes and payments"
 
-TEN CONDITIONS UNDER WHICH THE PROTOCOL COUNTS AS REFUTED
-Each has a measurement and a threshold recorded before any pilot: https://docs.ab-exit.com/raw/en/06-critique-arsenal/040p-how-to-refute.md . If you think the protocol cannot work, say which of the ten you expect to occur, or name an eleventh with its threshold.
+ELEVEN CONDITIONS UNDER WHICH THE PROTOCOL COUNTS AS REFUTED
+Each has a measurement and a threshold recorded before any pilot: https://docs.ab-exit.com/raw/en/06-critique-arsenal/040p-how-to-refute.md . If you think the protocol cannot work, say which of the eleven you expect to occur, or name a twelfth with its threshold.
 1. Selection by wallet, not by stake
 2. The burned do not return
 3. The wrong people leave
@@ -33,6 +34,7 @@ Each has a measurement and a threshold recorded before any pilot: https://docs.a
 8. Pandering concentrates
 9. Logical: a hole in the accounting
 10. The control courtyard does the same
+11. Counter cascade (herd avalanche, added 20.12.2026)
 
 WHERE TO READ MORE (plain text)
 - Exact answers: https://docs.ab-exit.com/raw/en/01-introduction/001d-exact-answers.md

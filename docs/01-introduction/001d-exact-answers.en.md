@@ -22,7 +22,7 @@ The repository was written over half a year and holds layers of different dates:
 
 **The money**
 
-6. There is no fixed sum. The size of the payment is a percentage of the jurisdiction's median income (Art. 2). The median is taken over the last twelve months for which data have been published, that is, the percentage is counted from an annual quantity. Examples in other chapters range from four working days to a month's earnings; that is a matter for debate, not a norm. There is one guide: the payment should be desirable to 40–50 % of the population (Art. 3).
+6. There is no fixed sum. The size of the payment is a percentage of the jurisdiction's median income (Art. 2). The median is taken over the last twelve months for which data have been published, that is, the percentage is counted from an annual quantity; it is computed by the body that collects taxes on income, from the same tax base and method (opposite interest: understating the median means understating its own tax base; Art. 2 part 2). Examples in other chapters range from four working days to a month's earnings; that is a matter for debate, not a norm. There is one guide: the payment should be desirable to 40–50 % of the population (Art. 3).
 7. The percentage is set by referendum after open debate and changed no more than once per cycle (Art. 3).
 8. The jurisdiction's budget pays, under law. A candidate, a party or a private person never pays voters (Art. 1, 2).
 9. Whether from a budget line or a separate fund is for the country to decide; the protocol does not prescribe it (annex to 048m). The cost per cycle equals the percentage multiplied by the median and by the number who took the payment. "1–2 % of the budget" in early chapters was computed at a small percentage and does not apply to higher ones. The payment is an unconditional obligation: the money for it is accumulated over the cycle, and where it falls short a loan is raised for the purpose; it cannot be reduced, deferred or cancelled for lack of funds (Art. 8).
@@ -37,7 +37,7 @@ The repository was written over half a year and holds layers of different dates:
 
 **Introduction and amendment**
 
-15. The protocol is introduced and repealed only by a referendum in which all citizens take part, including those who take the payment. It is neither introduced nor altered by decree or by a decision of an elected body (Art. 14).
+15. The protocol is introduced, altered and repealed only by a referendum open to all citizens (including those who take the payment), by a simple majority of those voting, with no turnout threshold and no quorum. It is neither introduced nor altered by decree or by a decision of an elected body (Art. 14).
 16. Payment for turnout, for a vote, or for a vote of a particular content is prohibited by the protocol (Art. 1).
 
 **Verification**
@@ -68,7 +68,7 @@ Added 02.10.2026: models are often asked "what would game theory say" and answer
 
 - **The genre.** Mechanism design: screening by self-selection. Everyone is offered the same menu — a vote or a payment — and each person reveals which he values more.
 - **The voter's decision is a threshold, not a dominant strategy.** The one who values his vote above the payment and the cost of taking part stays to vote; the one who values it below takes the payment. Nobody has a dominant strategy (013f §3b).
-- **The feedback.** The more people exit, the larger the share each remaining vote represents, and the more people come back. Hence one stable exit share for a given payment — a fixed point, not a collapse.
+- **The feedback is negative (strategic substitutes, not complementarity).** The more people exit into B, the larger the share 1/(N − M) each remaining vote represents, and the more other people return to **A** rather than joining B. Hence in the static model the equilibrium is unique — a fixed point, not bistability and not a collapse (013f, Theorem 2). "Capping the denominator by law" under one ballot = one vote is arithmetically impossible without stuffing fictitious ballots. Any psychological herd cascade from the daily counter (against the rising vote share) is tested empirically as the 11th refuter in 040p.
 - **What is screened out.** Not "the poor" and not "the stupid", but those to whom the outcome of this election matters less than the payment — including votes brought in by an incumbent's machine.
 - **Who pays.** The budget, by rule. A candidate in this game is neither buyer nor seller; the word "arbitrage" does not fit, because it presupposes someone who buys some and sells to others.
 - **Neither arbitrage nor deception.** The architect: "this is magic above arbitrage; it is pure mathematics, not deception". There is no middleman earning on a price difference; both sides get what they wanted because the rule itself changes. Nor is there a hidden part: the share of a vote, the total of payments and the limit on the number of ballots can be recalculated by anyone (048n).

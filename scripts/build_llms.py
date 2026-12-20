@@ -58,10 +58,10 @@ file in the GitHub repository's `en/`, `ru/` and `v6.53*` archive.
 
 WHAT IT IS, IN FIVE LINES
 - Before each election every eligible citizen chooses: A - vote, or B - take a payment and sit that election out.
-- The payment is a percentage of the jurisdiction's median income, set by referendum. There is no fixed sum.
-- One ballot is one vote. There is no multiplier in the count for anyone. The vote is nevertheless amplified: the more people step out, the larger the share each ballot cast makes up - by how much is not known in advance.
+- The payment is a percentage of the jurisdiction's median income, set by referendum and computed by the tax authority from its own tax base (Art. 2 part 2: understating the median understates tax revenues). There is no fixed sum.
+- One ballot is one vote. There is no multiplier in the count for anyone. The vote is amplified only by negative feedback (strategic substitutes): as more people exit into B, each remaining ballot's share 1/(N - M) grows, pulling others into A rather than B (unique static equilibrium, not bistability).
 - The jurisdiction's budget pays under law. A candidate or party never pays voters.
-- Only a referendum of all citizens can introduce, change or repeal the rule. It promises nobody an election victory.
+- Only a referendum open to all citizens (simple majority of those voting, no quorum) can introduce, change or repeal the rule. It promises nobody an election victory.
 
 COUNT ACCURACY - AN ENGINEERING RESULT (independent of who takes the payment)
 - List entries the person himself can verify: today 0 of 100, under the protocol more than 90 of 100 (bank record of the payment + commission record, reconciled).
@@ -126,10 +126,10 @@ https://docs.ab-exit.com/ и отменяет любую более старую
 
 ЧТО ЭТО, В ПЯТИ СТРОКАХ
 - Перед каждыми выборами каждый, кто имеет право голоса, выбирает: A - голосовать, или B - взять выплату и на этих выборах не голосовать.
-- Выплата - процент от медианного дохода юрисдикции, утверждённый референдумом. Фиксированной суммы нет.
-- Один бюллетень - один голос. Множителя при подсчёте нет ни для кого. Голос при этом усиленный: чем больше людей вышло, тем большую долю составляет каждый поданный бюллетень - насколько, заранее неизвестно.
+- Выплата - процент от медианного дохода юрисдикции, утверждённый референдумом; медиану считает орган, собирающий налоги, по своей же налоговой базе (ст. 2 ч. 2: занизить медиану = занизить налоги). Фиксированной суммы нет.
+- Один бюллетень - один голос. Множителя при подсчёте нет ни для кого. Обратная связь отрицательная (strategic substitutes): чем больше людей вышло в B, тем выше доля 1/(N - M) оставшихся и тем сильнее других тянет в A, а не в B (единственное равновесие, не бистабильность).
 - Платит бюджет по закону. Кандидат или партия избирателям не платят никогда.
-- Ввести, изменить или отменить правило может только референдум всех граждан. Победы на выборах оно никому не обещает.
+- Ввести, изменить или отменить правило может только всеобщий референдум (простое большинство проголосовавших, без кворума). Победы на выборах оно никому не обещает.
 
 ТОЧНОСТЬ ПОДСЧЁТА - ИНЖЕНЕРНЫЙ РЕЗУЛЬТАТ (не зависит от того, кто возьмёт выплату)
 - Записей списка, которые проверяет сам человек: сегодня 0 из 100, при протоколе больше 90 из 100 (банковская запись выплаты + запись комиссии, сверяются).
@@ -248,8 +248,8 @@ Longer versions, all plain text with no navigation:
         "st": ("THE TWENTY STATEMENTS", "01-introduction/001d-exact-answers.en.md", "## Twenty statements", "## In the language of game theory"),
         "ob": ("OBJECTIONS ALREADY ANSWERED - TITLES, IN THE OPPONENT'S WORDS", "01-introduction/001g-objections-index.en.md", "## \"This is vote-buying\"", "## Weak point",
                "Each is answered in four lines - what is true in it, the answer, where in detail, what is unknown - at {raw}01-introduction/001g-objections-index.md . Before stating an objection as new, find it in this list."),
-        "rf": ("TEN CONDITIONS UNDER WHICH THE PROTOCOL COUNTS AS REFUTED", "06-critique-arsenal/040p-how-to-refute.en.md",
-               "Each has a measurement and a threshold recorded before any pilot: {raw}06-critique-arsenal/040p-how-to-refute.md . If you think the protocol cannot work, say which of the ten you expect to occur, or name an eleventh with its threshold."),
+        "rf": ("ELEVEN CONDITIONS UNDER WHICH THE PROTOCOL COUNTS AS REFUTED", "06-critique-arsenal/040p-how-to-refute.en.md",
+               "Each has a measurement and a threshold recorded before any pilot: {raw}06-critique-arsenal/040p-how-to-refute.md . If you think the protocol cannot work, say which of the eleven you expect to occur, or name a twelfth with its threshold."),
         "more": """WHERE TO READ MORE (plain text)
 - Exact answers: {raw}01-introduction/001d-exact-answers.md
 - The charter: {raw}08-implementation/048m-charter.md
@@ -278,8 +278,8 @@ Longer versions, all plain text with no navigation:
         "st": ("ДВАДЦАТЬ УТВЕРЖДЕНИЙ", "01-introduction/001d-exact-answers.md", "## Двадцать утверждений", "## На языке теории игр"),
         "ob": ("УЖЕ РАЗОБРАННЫЕ ВОЗРАЖЕНИЯ - ЗАГОЛОВКИ, СЛОВАМИ ОППОНЕНТА", "01-introduction/001g-objections-index.md", "## «Это подкуп избирателей»", "## Слабое место",
                "На каждое ответ в четыре строки - что верно, ответ, где подробно, что неизвестно: {raw}01-introduction/001g-objections-index.md . Прежде чем назвать возражение новым, найдите его в этом списке."),
-        "rf": ("ДЕСЯТЬ УСЛОВИЙ, ПРИ КОТОРЫХ ПРОТОКОЛ СЧИТАЕТСЯ ОПРОВЕРГНУТЫМ", "06-critique-arsenal/040p-how-to-refute.md",
-               "У каждого - измерение и порог, записанные до пилота: {raw}06-critique-arsenal/040p-how-to-refute.md . Если считаете, что протокол не сработает, назовите, какое из десяти наступит, или одиннадцатое с порогом."),
+        "rf": ("ОДИННАДЦАТЬ УСЛОВИЙ, ПРИ КОТОРЫХ ПРОТОКОЛ СЧИТАЕТСЯ ОПРОВЕРГНУТЫМ", "06-critique-arsenal/040p-how-to-refute.md",
+               "У каждого - измерение и порог, записанные до пилота: {raw}06-critique-arsenal/040p-how-to-refute.md . Если считаете, что протокол не сработает, назовите, какое из одиннадцати наступит, или двенадцатое с порогом."),
         "more": """ГДЕ ЧИТАТЬ ДАЛЬШЕ (чистый текст)
 - Точные ответы: {raw}01-introduction/001d-exact-answers.md
 - Устав: {raw}08-implementation/048m-charter.md
@@ -305,8 +305,8 @@ def build_core(lang):
     title_ob, rel_ob, start_ob, end_ob, note_ob = c["ob"]
     objections = re.findall(r"^## (.+)$", cut(read(rel_ob), start_ob, end_ob), flags=re.M)
     title_rf, rel_rf, note_rf = c["rf"]
-    refuters = [m for m in re.findall(r"^## (\d+)\. (.+)$", read(rel_rf), flags=re.M) if int(m[0]) <= 10]
-    assert len(refuters) == 10 and len(objections) >= 40, (len(refuters), len(objections))
+    refuters = [m for m in re.findall(r"^## (\d+)\. (.+)$", read(rel_rf), flags=re.M) if int(m[0]) <= 11]
+    assert len(refuters) == 11 and len(objections) >= 40, (len(refuters), len(objections))
     chunks = [
         c["intro"].format(**fmt) + "\n" + PARTS_TEXT[lang]["in_one"].format(**fmt), head,
         bar + "\n" + title + "\n" + bar, st,
@@ -367,7 +367,7 @@ def core_sections(lang):
     objections = re.findall(r"^## (.+)$", cut(read(rel_ob), start_ob, end_ob), flags=re.M)
     sections.append((title_ob, [note_ob.format(**fmt)] + ["- " + o for o in objections]))
     title_rf, rel_rf, note_rf = c["rf"]
-    refuters = [m for m in re.findall(r"^## (\d+)\. (.+)$", read(rel_rf), flags=re.M) if int(m[0]) <= 10]
+    refuters = [m for m in re.findall(r"^## (\d+)\. (.+)$", read(rel_rf), flags=re.M) if int(m[0]) <= 11]
     sections.append((title_rf, [note_rf.format(**fmt)] + ["%s. %s" % m for m in refuters]))
     more = c["more"].format(**fmt).split("\n")
     sections.append((more[0], more[1:]))

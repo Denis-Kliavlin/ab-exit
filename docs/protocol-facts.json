@@ -45,8 +45,8 @@
     },
     {
       "id": 6,
-      "en": "There is no fixed sum. The size of the payment is a percentage of the jurisdiction's median income (Art. 2). The median is taken over the last twelve months for which data have been published, that is, the percentage is counted from an annual quantity. Examples in other chapters range from four working days to a month's earnings; that is a matter for debate, not a norm. There is one guide: the payment should be desirable to 40–50 % of the population (Art. 3).",
-      "ru": "Фиксированной суммы нет. Размер выплаты — процент от медианного дохода юрисдикции (ст. 2). Медиана берётся за последние двенадцать месяцев, по которым опубликованы данные, то есть процент считается от годовой величины. Примеры в других главах расходятся от четырёх рабочих дней до месячного заработка; это предмет дебатов, а не норма. Ориентир один: выплата должна быть желанна для 40–50 % населения (ст. 3)."
+      "en": "There is no fixed sum. The size of the payment is a percentage of the jurisdiction's median income (Art. 2). The median is taken over the last twelve months for which data have been published, that is, the percentage is counted from an annual quantity; it is computed by the body that collects taxes on income, from the same tax base and method (opposite interest: understating the median means understating its own tax base; Art. 2 part 2). Examples in other chapters range from four working days to a month's earnings; that is a matter for debate, not a norm. There is one guide: the payment should be desirable to 40–50 % of the population (Art. 3).",
+      "ru": "Фиксированной суммы нет. Размер выплаты — процент от медианного дохода юрисдикции (ст. 2). Медиана берётся за последние двенадцать месяцев, по которым опубликованы данные, то есть процент считается от годовой величины; её рассчитывает орган, собирающий налоги с доходов, по той же базе и методике, по которым он собирает налоги (обратный интерес: занизить медиану — значит занизить собственную налоговую базу; ст. 2 ч. 2). Примеры в других главах расходятся от четырёх рабочих дней до месячного заработка; это предмет дебатов, а не норма. Ориентир один: выплата должна быть желанна для 40–50 % населения (ст. 3)."
     },
     {
       "id": 7,
@@ -90,8 +90,8 @@
     },
     {
       "id": 15,
-      "en": "The protocol is introduced and repealed only by a referendum in which all citizens take part, including those who take the payment. It is neither introduced nor altered by decree or by a decision of an elected body (Art. 14).",
-      "ru": "Протокол вводит и отменяет только референдум, в котором участвуют все граждане, включая тех, кто берёт выплату. Указом или решением избранного органа он не вводится и не меняется (ст. 14)."
+      "en": "The protocol is introduced, altered and repealed only by a referendum open to all citizens (including those who take the payment), by a simple majority of those voting, with no turnout threshold and no quorum. It is neither introduced nor altered by decree or by a decision of an elected body (Art. 14).",
+      "ru": "Протокол вводит, меняет и отменяет только референдум, в котором вправе участвовать все граждане (включая тех, кто берёт выплату), простым большинством проголосовавших, без порога явки и кворума. Указом или решением избранного органа он не вводится и не меняется (ст. 14)."
     },
     {
       "id": 16,

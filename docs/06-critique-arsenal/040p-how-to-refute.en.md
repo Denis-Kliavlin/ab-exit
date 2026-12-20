@@ -78,15 +78,22 @@
 **Threshold.** The difference between courtyards within error on all three indicators (turnout, composition by stake, the share of taker-analogues) — the rule's effect is not shown; not a refutation but a null, and the pilot is repeated at another percentage.
 **Not a refutation.** A rise in turnout in both courtyards: attention to a pilot is expected.
 
-## 11. What is not on the list — and why
+## 11. Counter cascade (herd avalanche, added 20.12.2026)
+
+**What would have to be true.** Daily publication of the counter (Art. 9), instead of negative feedback 1/(N − M) (a rising share of stayers pulling others into A), triggers a psychological herd cascade into B: people see "everyone taking money" and exit into B despite the rising weight of each vote.
+**Measurement.** Compare final B share on matched precincts with daily counter publication against control precincts publishing totals only after the window closes.
+**Threshold.** A difference in final B share above 15 percentage points, other things equal — pre-close daily publication (Art. 9 part 1) is refuted, not the rule itself: the counter switches to post-close publication.
+**Not a refutation.** A moderate shift in timing across window days without a cascade gap in the final share.
+
+## 12. What is not on the list — and why
 
 Not included: "turnout will fall" (expected), "it is bribery" (legal, not empirical; 1g), "adopted nowhere" (true and not a refutation), "the radicals remain" (that is item 3, recorded with a threshold), "the authorities will ban it" (a move of the authorities, not a property of the rule; the forks of 1c). And not included: "Grok/Gemini did not believe it" — a model's agreement or disagreement is not data (040m §5j).
 
-## 12. How to use this
+## 13. How to use this
 
-Before the pilot — publish this list as it is. After the pilot — go through the ten items and record for each: did not occur / occurred at this percentage / occurred in principle. Any outcome not described here counts as neither victory nor defeat until it is recorded as an eleventh item — in advance, for the next round. So "prove or refute" becomes a procedure, not an argument.
+Before the pilot — publish this list as it is. After the pilot — go through the eleven items and record for each: did not occur / occurred at this percentage / occurred in principle. Any outcome not described here counts as neither victory nor defeat until it is recorded as the next item — in advance, for the next round. So "prove or refute" becomes a procedure, not an argument.
 
-## 13. Weak point
+## 14. Weak point
 
 The thresholds in items 1–8 are the assistant's estimates, not the result of a power calculation; with a small courtyard (048l) sampling error may exceed any effect, and then the pilot refutes and confirms nothing — this must be computed before the start (Angrist) — computed in 048l: for courtyards of 500 read thresholds 1–5 as "a difference of at least 16 points", for courtyards of 1,000 "at least 11"; less is a null, not a result. The architect's decision on scale (048l): the first test of the rule is a bankrupt city of 50–200 thousand, at which size the thresholds are distinguishable from one or two points; the courtyard remains a rehearsal of the design. Item 7 refutes adoption, not the rule. And the list is open: if a cold reader or a living laureate names an eleventh refuter, its place is here, with a threshold — before the data exist.
 
