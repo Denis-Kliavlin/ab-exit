@@ -142,6 +142,19 @@ The finding matters more than the correction. The portal was built on grants fro
 
 Country material left in the general sections as illustration alongside other countries: compulsory driving schools and cash registers (015b.6c, 019c.1), the price and construction cost of housing, building permits and land conversion (019c.6c), the excise on importing a car and the share of VAT in the budget (019c.6e), the forecast of the share of car owners among those who stay (019c.6g), the 2024 vote-buying scheme and pensions (019d.2–4b), the calculations "a bus or a house" and "the village or flats" (013e.5).
 
+## 16. Who sells a vote in practice: 25,882 official reports (2024–2025)
+
+The analytical report *"Corupția electorală în Republica Moldova: profiluri sociale, disparități de gen și răspuns instituțional"* (Partnership for Development Centre — CPD — supported by UNDP Moldova and UN Women Moldova, official data from September 2024 to August 2025) provides a rare administrative cross-section of passive electoral corruption across **25,882 contravention reports and 77 criminal cases**:
+
+| Indicator | Share among sanctioned persons |
+|---|---|
+| Women | **61.9 %** (roughly 20 % higher likelihood than men; primary driver — economic vulnerability) |
+| Without active employment (unemployed) | **57.5 %** |
+| Pensioners | **28.3 %** |
+| **Total outside the active labour market** | **85.8 %** (over 85 %) |
+
+This dataset is direct administrative confirmation of the dependent/purchased electorate portrait in [001f §2](../01-introduction/001f-core-electorate.md) and [019d](../04-electoral-dynamics/019d-market-price-of-vote.md). The bought mass is neither an abstract "apathetic" nor an ideological voter, but overwhelmingly economically vulnerable people outside the active labour market. Under AB-EXIT, a lawful unconditional budget payment D = p × M removes the illicit vote-buying market at the root: instead of criminal risk for a one-off bribe, the person gets a lawful exit B, while inside the remaining hall A those who pay taxes and generate GDP gain a decisive share for the first time.
+
 ---
 
 **Related:** 053 (Moldova: the opportunities) · 019c (reform by subtraction) · 013e (the laws of economics in politics) · 019d (the market price of a vote) · 018.40–41 (the pizzeria test) · 015b.6b–6c (the low base)

@@ -30,6 +30,8 @@ Putin's core and Orbán's core are, by the data, one and the same person (Levada
 
 **The United States and Germany** — the same age, a different nature: the decider is the reliable voter of 60+, who comes by himself (US 2024: turnout of the 65+ — 74.7 %; Germany 2025: the 50–69 — about 85–87 %). Nobody holds him, and the lever "you are made to do it for free" does not apply to him; the question to him is different — will the indifferent one take the payment for what he no longer cares about (055c §6.7).
 
+**Direct administrative confirmation on vote-buying — Moldova (2024–2025).** A study by CPD supported by UNDP Moldova and UN Women across **25,882 contravention reports and 77 criminal cases** of passive electoral corruption (September 2024 – August 2025) produced the exact same portrait: **61.9 % women**, **57.5 % unemployed**, **28.3 % pensioners** — **85.8 % (over 85 %)** outside the active labour market ([053b §16](../09-other-countries/053b-moldova-in-figures.md)).
+
 ## 2b. Not a joke: the infantile core and "drop the nuke"
 
 *Added 08.10.2026 at the architect's demand: "it must be shown exactly that the light and unserious attitude to populism, to the ageing of the dependent electorate and to its senile and infantile state is no joke; it came very close to dropping the nuke, with no understanding at all of the consequences for all humanity". The words "senile" and "infantile" are the architect's; the text below keeps the repository's rule: this is a state, not a type of person (011b), and it is described from data.*
