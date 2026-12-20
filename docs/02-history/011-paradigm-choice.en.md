@@ -150,6 +150,16 @@ This reformulation must be recorded at several levels.
 
 Without the emotional mobilisation of millions the referendum does not pass, and all the technical mechanism design stays in the offices of academics and venture capitalists.
 
+## 11.11. The right to walk away with your money: a fair deal against a game with no exit (the architect's move, 20.12.2026)
+
+In two and a half thousand years of democracy, a citizen has never had a dignified, lawful and rewarding exit. In Athens, the non-participant was branded an *idiotes*; in modern democracies abstention is either fined or stigmatised as irresponsibility while leaving the person empty-handed. The choice was always between struggling over something you do not want to manage, or walking out in shame and for nothing.
+
+The plain yardstick is any honest transaction in ordinary life. When buying a house, you can always stand up, honestly say "I do not understand this" or "I dislike both offers", and **walk away with your money in your pocket**. That right to walk away with your own money is what forces sellers not to lie and to keep up quality. In elections that basic right is missing: you did not even enter this game voluntarily — you were born into it — yet you cannot walk away with your share. Even if both candidates repel you, you leave empty-handed while one of them still takes your taxes.
+
+Behind that design stands not an abstract "state", but concrete people and apparatuses who benefit from maintaining an illusion of choice with no exit: as long as the payer cannot take his share and step away from the table, the managers of the budget risk nothing. The only real difference between a free counterparty and a bound subject is the right to say "no" and leave with what is yours.
+
+AB-EXIT brings the rule of an honest deal into elections for the first time — like returning an unwanted ticket to the box office rather than selling it to a tout. This is a rational expansion of rights, not a reduction, freeing both sides at once: the person who does not follow politics or sees no worthy candidate is freed from being forced to pick a "lesser evil" with no exit; the person who creates value and pays taxes is freed from helplessness before an indifferent hall. A relationship with no exit becomes, for the first time, an honest contract between equal counterparties.
+
 ## The final thesis
 
 AB-EXIT is not an electoral reform in the traditional sense. It is **the first institutional gesture from the state to the citizen framed as respect rather than as demand**.
