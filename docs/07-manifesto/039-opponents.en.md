@@ -138,4 +138,25 @@ Two boundaries so that the thesis holds. First: the protocol dismisses nobody; i
 
 *The limiting case of the payroll — the rentier state (16 October 2026).* Where a regime lives not on taxes from the producers but on rent, the whole population can be put on the payroll; but a vote is cheap only for the poor, and a ration is irreplaceable only where there is nowhere else to get anything — so the rent goes into distribution through the regime's hands, not into people's incomes. The architect's hypothesis: poverty is a vote-price policy; Venezuela and Iran — 057d §3b, 057c §6b.
 
+### 88.10. The abolition-of-slavery analogy: "forced to vote — are you a slave?" (the architect's move, 20.12.2026)
+
+The architect: "AB-EXIT is like the abolition of slavery, only higher, and nobody [among ordinary people] is against it. Were you forced to vote? Are you a slave?"
+
+The analogy holds by the alignment of sides. Under the abolition of slavery there were no losers among ordinary people — neither the enslaved (who gained freedom), nor free workers (freed from forced-labour dumping), nor honest businesses (which gained a solvent market). Opposition came from one narrow layer: slave owners, overseers and brokers — those whose income depended solely on people having no exit.
+
+With AB-EXIT the line-up is the same. Compulsory voting (whether enforced by statutory fine or by the unspoken compulsion "pick the lesser evil, or walk out in shame and empty-handed", [011 §11.11](../02-history/011-paradigm-choice.md)) turns the citizen into a hostage of the ballot box with no dignified exit. The protocol removes that unfreedom and harms no group of ordinary citizens — left or right, poor or rich:
+
+- the indifferent or exhausted voter gets a lawful, rewarding exit instead of compulsion;
+- the committed voter of any persuasion (including ideological conservatives and liberals alike) stays in A — his share in the hall rises because indifferent noise exits, not convictions;
+- the "burned-out" creator and taxpayer gains a working lever of influence for the first time.
+
+**Who is genuinely against it and why — only the narrow layer of beneficiaries of a game with no exit:**
+
+1. **Political monopolists and budget managers** whose power rests on an indifferent or dependent hall;
+2. **Turnout brokers, political operatives and vote-buying networks**, whose market is wiped out overnight by a lawful budget payment D;
+3. **Crony monopolists on state contracts and regulatory barriers** (as distinct from ordinary businesses that earn from customers and gain from fair rules);
+4. **Merchants of polarisation** — media outlets and party machines that live on the blackmail "vote out of fear, or disaster follows".
+
+The only group outside these four that may object in good faith is civic-rights advocates reasoning in pre-AB-EXIT terms who fear the poor will take the money and be left undefended. That is a misconception rather than a structural enemy: the door back is open every cycle (any attempt to harm those who took B brings them back into A to sweep out the government next election), and the payment D = p × M is automatically tied to the country's median income.
+
 ---
