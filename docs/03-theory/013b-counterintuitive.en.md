@@ -17,6 +17,8 @@ The analysis shows the opposite. Braess arises when users of the new road create
 
 The mirror consequence explains the failure of prohibitive reforms: "remove the road" (forbid, shame, make abstention or populist mobilisation harder) does not work in politics — the noisy flow does not vanish, it stays in the system, angry and mobilisable. The Braess intuition "remove the option and things improve" is unavailable in the electoral environment; only ours is available: add an option that pays the noise to remove itself.
 
+*An addition from the DeepSeek audit, December 2026.* The same effect from the other side: the person who takes the payment does not himself take into account the growth in other people's weight. The payment is the price at which this effect is taken into account, and it is set not by a regulator but by a referendum of all ([048m art. 3](../08-implementation/048m-charter.md); on the right to the vote — [036c §2](../06-critique-arsenal/036c-nobel-third-circle.md)).
+
 ## 13b.3. Axelrod's tournament: turning a one-shot game into a repeated one
 
 Axelrod's counter-intuitive result (the evolution of cooperation): in a repeated game it is not predators that win but "nice, forgiving, but retaliatory" strategies (tit-for-tat) — under four conditions: a long shadow of the future, distinguishability of the partner's moves, cheap retaliation, and simplicity of strategy.

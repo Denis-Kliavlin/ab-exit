@@ -81,9 +81,10 @@
 ## 11. Counter cascade (herd avalanche, added 20.12.2026)
 
 **What would have to be true.** Daily publication of the counter (Art. 9), instead of negative feedback 1/(N − M) (a rising share of stayers pulling others into A), triggers a psychological herd cascade into B: people see "everyone taking money" and exit into B despite the rising weight of each vote.
-**Measurement.** Compare final B share on matched precincts with daily counter publication against control precincts publishing totals only after the window closes.
-**Threshold.** A difference in final B share above 15 percentage points, other things equal — pre-close daily publication (Art. 9 part 1) is refuted, not the rule itself: the counter switches to post-close publication.
+**Measurement.** Compare final B share on matched precincts of three groups: with daily publication of the counter by precinct; with smoothed publication — once a week and by district; and control precincts publishing totals only after the window closes. The middle group separates "I see the price of my vote" from "I see my neighbours taking it".
+**Threshold.** A difference in final B share above 15 percentage points, other things equal — daily publication of the counter by precinct (Art. 9 part 1) is refuted, not the rule itself. The remedy is stepwise: first the counter is smoothed — less often and coarser; post-close publication is introduced only if the smoothed counter also gives a difference above the threshold. A difference below 3 percentage points — there is no herd effect, Art. 9 stays as it is.
 **Not a refutation.** A moderate shift in timing across window days without a cascade gap in the final share.
+**The price of the remedy (addition of 23 December 2026, from the DeepSeek audit).** The counter is not only a control but a price tag: from it a person learns how much his vote weighs now, and the choice is made at a known price ([013f, "the second level"](../03-theory/013f-formal-statement.md)). A counter closed until the end of the window returns the decision to blindness, as today; so smoothing comes first, not closing. The figures "once a week" and "3 percentage points" are the assistant's proposal, to be refined by the pilot. 🟡
 
 ## 12. What is not on the list — and why
 
