@@ -333,6 +333,8 @@ The model read the core in parts — all six files `llms-core-ru-N.txt` opened b
 
 **The lesson.** A model checks the numerator until it is shown the denominator.
 
+**The sign error.** Having seen the denominator, the model called the link "complementarity", derived two equilibria from it and advised "stabilising the denominator". The sign is the opposite: the more people have taken the payment, the more it pays to stay, and the equilibrium is single ([1g](../01-introduction/001g-objections-index.md): "The floating denominator gives two equilibria…").
+
 ## 6. Weak point
 
 A reader of the same family as the author confirms what the author is able to see and misses what the family does not see. Thirty-seven findings are a lower bound, not a complete list; and the corrections were made by notices, not by rewriting: the old number still stands in the text, only now with a correction above it. 🟡 The architect's move on why writing with AI is not a weakness but the condition of assembly (a car from old parts) — [006b §3c](../02-history/006b-predecessors-and-gaps.md).

@@ -19,6 +19,7 @@ OBJECTIONS ALREADY ANSWERED - TITLES, IN THE OPPONENT'S WORDS (continued)
 - "The active 30 % will gut public hospitals, schools and transit and move to private clinics and schools"
 - "The bank statement for payment B becomes a receipt for reverse coercion: a boss forces disloyal staff to take the money and not vote"
 - "What about phantom voters ('dead souls')? The authorities will invent phantoms and steal both votes and payments"
+- "The floating denominator gives two equilibria: either almost everyone votes or almost everyone takes the money; it must be capped by law"
 
 ELEVEN CONDITIONS UNDER WHICH THE PROTOCOL COUNTS AS REFUTED
 Each has a measurement and a threshold recorded before any pilot: https://docs.ab-exit.com/raw/en/06-critique-arsenal/040p-how-to-refute.md . If you think the protocol cannot work, say which of the eleven you expect to occur, or name a twelfth with its threshold.
