@@ -43,6 +43,17 @@ This is the rigorous form of the main fork in 001c §3: free abstention stops be
 
 This is the thermostat (13.9) as a fixed point: the more have left, the dearer the vote, the more return. The point is an equilibrium of flow, not of rest: from cycle to cycle the distribution of stakes changes and β\* moves with it (055c §6.3b: "there is no equilibrium, the system keeps moving" — true of the trajectory; the theorem speaks of each single cycle).
 
+**The second level — the architect's move (December 2026).** "And here there is a second level: whoever wants to take the money always knows how much his vote weighs, and that is not a constant either". The payment *D* is constant within a cycle, while the vote a person gives up grows dearer with everyone who leaves: the share of one ballot is 1/(*N* − *M*). The first takers give up a cheap vote, the late ones a dear one.
+
+| Share who have already taken the payment, β | Share of one ballot relative to the initial one, 1/(1 − β) | Stake threshold *v\** relative to the initial one, 1 − β |
+|---|---|---|
+| 0 % | 1 | 1 |
+| 30 % | 1.4 | 0.7 |
+| 50 % | 2 | 0.5 |
+| 70 % | 3.3 | 0.3 |
+
+This is the same threshold formula from the proof: *v\**(β) = *N(D + c)*(1 − β). When half have taken the payment, staying pays for people with half the stake: the mechanism brakes itself at the level of one person, and that is why the equilibrium is single. There is no multiplier in the count: one ballot is one vote. And the choice is made at a known price: the counter ([048m art. 9](../08-implementation/048m-charter.md)) shows every day how many people have left, so everyone sees how much his vote weighs now. Today nobody knows this before an election: staying home is decided blind and for nothing ([048f §4f](../08-implementation/048f-double-entry-elections.md)).
+
 **Theorem 3 — sorting by a single quantity.** In equilibrium those and only those vote whose *v* > *v\**(β\*). The exit share rises with *D*, but more slowly than it would without the feedback.
 
 *Proof.* The first part is the definition of the threshold. The second: as *D* rises, *G* shifts upward at every β, the root of *h* shifts right, so dβ\*/d*D* > 0. The rise of β\* raises *w* and thereby lowers the threshold, damping part of the effect; the direct effect *F′·N*(1 − β) is divided by 1 + *F′·N(D + c)* > 1. ∎
