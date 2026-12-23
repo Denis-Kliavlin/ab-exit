@@ -28,6 +28,7 @@
 **Measurement.** Takers among former voters — by employment (budget/private/self-employed), by dependence on an employer, by self-report "voted when asked / on my own".
 **Threshold.** If the share of "on my own, private sector" among the takers is above their share among former voters — refuted at this percentage.
 **Not a refutation.** That the dependent and the brought-in take: that is the aim.
+**A precinct-level measurement (addition of 23 December 2026, from the DeepSeek audit).** The relation between the share of takers in a precinct and the earlier share of the candidate whose support was secured by bringing voters in. If the payment is taken less often in his precincts than elsewhere, while precincts of independent voting empty out, this is the same outcome — "the wrong people leave" — seen from the other side; the threshold is the same.
 
 ## 4. The machine's second move beats the budget
 
