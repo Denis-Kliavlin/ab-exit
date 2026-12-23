@@ -327,6 +327,12 @@ The architect ran a third clean test of Grok: "Willie Wilson for Mayor 2027 take
 
 Grok's conclusion, verbatim: the protocol is "the newest and potentially the strongest lever for a candidate with a 10 % ceiling; the rest he has either already tried or can improve, but the ceiling of those improvements is markedly lower." That is 048n, confirmed from outside.
 
+## 5l. DeepSeek, a "red team" audit, December 2026: an audit of the numerator
+
+The model read the core in parts — all six files `llms-core-ru-N.txt` opened by direct links — and gave its verdict: there is no fatal logical contradiction in the core. Its first pass, however, was bookkeeping: it checked the precinct balance as an identity and did not see that the denominator is a quantity every exit changes. The architect pointed this out ([048f §4f](../08-implementation/048f-double-entry-elections.md)), and the model conceded: "without an analysis of the floating denominator the audit was bookkeeping, not game-theoretic".
+
+**The lesson.** A model checks the numerator until it is shown the denominator.
+
 ## 6. Weak point
 
 A reader of the same family as the author confirms what the author is able to see and misses what the family does not see. Thirty-seven findings are a lower bound, not a complete list; and the corrections were made by notices, not by rewriting: the old number still stands in the text, only now with a correction above it. 🟡 The architect's move on why writing with AI is not a weakness but the condition of assembly (a car from old parts) — [006b §3c](../02-history/006b-predecessors-and-gaps.md).
