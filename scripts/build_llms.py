@@ -236,7 +236,7 @@ CORE = {
         "intro": """# AB-EXIT — the core in one file
 
 A digest for a reader with room for one request: the rule, the errors readers make most often,
-how to assess the proposal, the twenty statements, the title of every objection already answered
+how to assess the proposal, the twenty statements, a glossary of ten terms, the title of every objection already answered
 and the eleven conditions under which the protocol counts as refuted. Generated from the
 authoritative pages; when a chapter of the site disagrees with this file, this file is correct.
 
@@ -246,6 +246,10 @@ Longer versions, all plain text with no navigation:
 - the two authoritative pages: {raw}01-introduction/001d-exact-answers.md and {raw}08-implementation/048m-charter.md""",
         "fix": ("Part 3, question 10, gives", "048n, question 10, gives"),
         "st": ("THE TWENTY STATEMENTS", "01-introduction/001d-exact-answers.en.md", "## Twenty statements", "## In the language of game theory"),
+        "gl": ("GLOSSARY: THE WORDS FOR PEOPLE ARE STATES AT A GIVEN ELECTION, NOT TYPES AND NOT JUDGEMENTS", "01-introduction/001h-glossary.en.md",
+               "Ten terms from the glossary; all of them, with where each is examined: {raw}01-introduction/001h-glossary.md . Do not invent a definition for a term of the repository: if it is not here, open the glossary.",
+               ["state", '"apathetic"', '"the meek"', '"the burned"', '"the deferring"', '"the core"', '"the brought-in"', '"those who stay"', '"the takers"', '"populist"'],
+               "Not:"),
         "ob": ("OBJECTIONS ALREADY ANSWERED - TITLES, IN THE OPPONENT'S WORDS", "01-introduction/001g-objections-index.en.md", "## \"This is vote-buying\"", "## Weak point",
                "Each is answered in four lines - what is true in it, the answer, where in detail, what is unknown - at {raw}01-introduction/001g-objections-index.md . Before stating an objection as new, find it in this list."),
         "rf": ("ELEVEN CONDITIONS UNDER WHICH THE PROTOCOL COUNTS AS REFUTED", "06-critique-arsenal/040p-how-to-refute.en.md",
@@ -266,7 +270,7 @@ Longer versions, all plain text with no navigation:
         "intro": """# AB-EXIT — ядро в одном файле
 
 Выжимка для читателя, у которого место на один запрос: правило, самые частые ошибки чтения,
-как оценивать предложение, двадцать утверждений, заголовок каждого уже разобранного возражения
+как оценивать предложение, двадцать утверждений, словарь из десяти терминов, заголовок каждого уже разобранного возражения
 и одиннадцать условий, при которых протокол считается опровергнутым. Собрано из авторитетных страниц;
 если глава сайта расходится с этим файлом, верен этот файл.
 
@@ -276,6 +280,10 @@ Longer versions, all plain text with no navigation:
 - две авторитетные страницы: {raw}01-introduction/001d-exact-answers.md и {raw}08-implementation/048m-charter.md""",
         "fix": ("часть 3, вопрос 10 - арифметика", "048n, вопрос 10 - арифметика"),
         "st": ("ДВАДЦАТЬ УТВЕРЖДЕНИЙ", "01-introduction/001d-exact-answers.md", "## Двадцать утверждений", "## На языке теории игр"),
+        "gl": ("СЛОВАРЬ: СЛОВА О ЛЮДЯХ - ЭТО СОСТОЯНИЯ НА ДАННЫХ ВЫБОРАХ, А НЕ ТИПЫ И НЕ ОЦЕНКИ", "01-introduction/001h-glossary.md",
+               "Десять терминов из глоссария; все термины и где каждый разобран: {raw}01-introduction/001h-glossary.md . Не придумывайте определение термину репозитория: если его здесь нет, откройте глоссарий.",
+               ["состояние", "«апатик»", "«тихоня»", "«обожжённые»", "«уступивший»", "«ядро»", "«привезённые»", "«оставшиеся»", "«взявшие»", "«популист»"],
+               "Не значит:"),
         "ob": ("УЖЕ РАЗОБРАННЫЕ ВОЗРАЖЕНИЯ - ЗАГОЛОВКИ, СЛОВАМИ ОППОНЕНТА", "01-introduction/001g-objections-index.md", "## «Это подкуп избирателей»", "## Слабое место",
                "На каждое ответ в четыре строки - что верно, ответ, где подробно, что неизвестно: {raw}01-introduction/001g-objections-index.md . Прежде чем назвать возражение новым, найдите его в этом списке."),
         "rf": ("ОДИННАДЦАТЬ УСЛОВИЙ, ПРИ КОТОРЫХ ПРОТОКОЛ СЧИТАЕТСЯ ОПРОВЕРГНУТЫМ", "06-critique-arsenal/040p-how-to-refute.md",
@@ -293,6 +301,30 @@ Longer versions, all plain text with no navigation:
 }
 
 
+def glossary_lines(lang):
+    """Selected rows of the glossary (1h) as one line per term: term - meaning - what it is not."""
+    title, rel, note, keys, not_label = CORE[lang]["gl"]
+    rows = {}
+    for line in read(rel).split("\n"):
+        if not line.startswith("| **"):
+            continue
+        cells = [x.strip() for x in line.strip().strip("|").split("|")]
+        if len(cells) < 3:
+            continue
+        plain = [re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", x).replace("**", "").replace("\\*", "*") for x in cells]
+        rows[plain[0]] = plain
+    out = []
+    for key in keys:
+        hit = [v for k, v in rows.items() if k.startswith(key)]
+        assert len(hit) == 1, (lang, key, len(hit))
+        term, meaning, is_not = hit[0][0], hit[0][1].rstrip("."), hit[0][2].rstrip(".")
+        text = "- %s: %s." % (term, meaning)
+        if len(is_not) > 2:
+            text += " %s %s." % (not_label, is_not)
+        out.append(text)
+    return title, note, out
+
+
 def build_core(lang):
     c = CORE[lang]
     fmt = {"site": SITE, "raw": RAW[lang]}
@@ -307,9 +339,11 @@ def build_core(lang):
     title_rf, rel_rf, note_rf = c["rf"]
     refuters = [m for m in re.findall(r"^## (\d+)\. (.+)$", read(rel_rf), flags=re.M) if int(m[0]) <= 11]
     assert len(refuters) == 11 and len(objections) >= 40, (len(refuters), len(objections))
+    title_gl, note_gl, gl = glossary_lines(lang)
     chunks = [
         c["intro"].format(**fmt) + "\n" + PARTS_TEXT[lang]["in_one"].format(**fmt), head,
         bar + "\n" + title + "\n" + bar, st,
+        bar + "\n" + title_gl + "\n" + bar, note_gl.format(**fmt), "\n".join(gl),
         bar + "\n" + title_ob + "\n" + bar, note_ob.format(**fmt), "\n".join("- " + o for o in objections),
         bar + "\n" + title_rf + "\n" + bar, note_rf.format(**fmt), "\n".join("%s. %s" % m for m in refuters),
         bar + "\n" + c["more"].format(**fmt),
@@ -363,6 +397,8 @@ def core_sections(lang):
     title, rel, start, end = c["st"]
     st = re.sub(r"^## .*\n", "", clean(cut(read(rel), start, end)), count=1).strip()
     sections.append((title, [l for l in st.split("\n") if l.strip()]))
+    title_gl, note_gl, gl = glossary_lines(lang)
+    sections.append((title_gl, [note_gl.format(**fmt)] + gl))
     title_ob, rel_ob, start_ob, end_ob, note_ob = c["ob"]
     objections = re.findall(r"^## (.+)$", cut(read(rel_ob), start_ob, end_ob), flags=re.M)
     sections.append((title_ob, [note_ob.format(**fmt)] + ["- " + o for o in objections]))

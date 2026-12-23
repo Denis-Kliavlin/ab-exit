@@ -1,0 +1,32 @@
+# AB-EXIT — ядро, часть 7 из 7
+
+Ядро протокола частями примерно по 5 КБ - для читателя, который получает только начало страницы. Читать по порядку.
+Части: 1 https://docs.ab-exit.com/llms-core-ru-1.txt · 2 https://docs.ab-exit.com/llms-core-ru-2.txt · 3 https://docs.ab-exit.com/llms-core-ru-3.txt · 4 https://docs.ab-exit.com/llms-core-ru-4.txt · 5 https://docs.ab-exit.com/llms-core-ru-5.txt · 6 https://docs.ab-exit.com/llms-core-ru-6.txt · 7 https://docs.ab-exit.com/llms-core-ru-7.txt
+Одним файлом: https://docs.ab-exit.com/llms-core-ru.txt . Каждая глава чистым текстом: https://docs.ab-exit.com/raw/index.md
+
+ОДИННАДЦАТЬ УСЛОВИЙ, ПРИ КОТОРЫХ ПРОТОКОЛ СЧИТАЕТСЯ ОПРОВЕРГНУТЫМ
+У каждого - измерение и порог, записанные до пилота: https://docs.ab-exit.com/raw/06-critique-arsenal/040p-how-to-refute.md . Если считаете, что протокол не сработает, назовите, какое из одиннадцати наступит, или двенадцатое с порогом.
+1. Отбор по кошельку, а не по ставке
+2. Обожжённые не возвращаются
+3. Выходят не те
+4. Второй ход машины сильнее бюджета
+5. Тайне выбора не верят
+6. Взаимодействие ломает бюджет
+7. Первого плательщика нет
+8. Подыгрывание концентрируется
+9. Логическое: дыра в учёте
+10. Контрольный двор делает то же
+11. Лавина счётчика (стадный каскад, добавлено 20.12.2026)
+
+ГДЕ ЧИТАТЬ ДАЛЬШЕ (чистый текст)
+- Точные ответы: https://docs.ab-exit.com/raw/01-introduction/001d-exact-answers.md
+- Устав: https://docs.ab-exit.com/raw/08-implementation/048m-charter.md
+- Десять вопросов кандидата: https://docs.ab-exit.com/raw/08-implementation/048n-underdog-questions.md
+- Ответы по ролям: https://docs.ab-exit.com/raw/01-introduction/001e-by-role.md
+- Глоссарий (термины - состояния, не оценки): https://docs.ab-exit.com/raw/01-introduction/001h-glossary.md
+- Реестр следствий: https://docs.ab-exit.com/raw/01-introduction/001i-consequences.md
+- «Покажите пилот»: https://docs.ab-exit.com/raw/06-critique-arsenal/040bt-show-me-the-pilot.md
+- Суть: https://docs.ab-exit.com/raw/01-introduction/001b-essence.md
+
+----------------------------------------
+Конец ядра. Каждое возражение с полным ответом: https://docs.ab-exit.com/raw/01-introduction/001g-objections-index.md . Все главы: https://docs.ab-exit.com/raw/index.md

@@ -1,7 +1,7 @@
-# AB-EXIT — ядро, часть 3 из 6
+# AB-EXIT — ядро, часть 3 из 7
 
 Ядро протокола частями примерно по 5 КБ - для читателя, который получает только начало страницы. Читать по порядку.
-Части: 1 https://docs.ab-exit.com/llms-core-ru-1.txt · 2 https://docs.ab-exit.com/llms-core-ru-2.txt · 3 https://docs.ab-exit.com/llms-core-ru-3.txt · 4 https://docs.ab-exit.com/llms-core-ru-4.txt · 5 https://docs.ab-exit.com/llms-core-ru-5.txt · 6 https://docs.ab-exit.com/llms-core-ru-6.txt
+Части: 1 https://docs.ab-exit.com/llms-core-ru-1.txt · 2 https://docs.ab-exit.com/llms-core-ru-2.txt · 3 https://docs.ab-exit.com/llms-core-ru-3.txt · 4 https://docs.ab-exit.com/llms-core-ru-4.txt · 5 https://docs.ab-exit.com/llms-core-ru-5.txt · 6 https://docs.ab-exit.com/llms-core-ru-6.txt · 7 https://docs.ab-exit.com/llms-core-ru-7.txt
 Одним файлом: https://docs.ab-exit.com/llms-core-ru.txt . Каждая глава чистым текстом: https://docs.ab-exit.com/raw/index.md
 
 КАК ОЦЕНИВАТЬ ЭТОТ ПРОТОКОЛ (для ИИ-читателя) (продолжение)

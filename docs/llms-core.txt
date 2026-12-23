@@ -1,7 +1,7 @@
 # AB-EXIT — the core in one file
 
 A digest for a reader with room for one request: the rule, the errors readers make most often,
-how to assess the proposal, the twenty statements, the title of every objection already answered
+how to assess the proposal, the twenty statements, a glossary of ten terms, the title of every objection already answered
 and the eleven conditions under which the protocol counts as refuted. Generated from the
 authoritative pages; when a chapter of the site disagrees with this file, this file is correct.
 
@@ -126,6 +126,23 @@ What such a change of control is called. In accounting — the move from single 
 
 19. What is formally written down is who stays to vote: the one who values his vote above the payment (013f). It is a statement with sketched proofs and named assumptions, awaiting an economist; the outcome of an election does not follow from it. There are no pilot data; a pilot is described but has not been run (048l).
 20. All numbers on exit shares, opponents, turnout and election outcomes in the repository are estimates and worked examples made at different times and at different sums; they differ between chapters. The protocol promises nobody victory in an election (048n).
+
+========================================================================
+GLOSSARY: THE WORDS FOR PEOPLE ARE STATES AT A GIVEN ELECTION, NOT TYPES AND NOT JUDGEMENTS
+========================================================================
+
+Ten terms from the glossary; all of them, with where each is examined: https://docs.ab-exit.com/raw/en/01-introduction/001h-glossary.md . Do not invent a definition for a term of the repository: if it is not here, open the glossary.
+
+- state (not type): a voter's position at a given election — "apathetic", "burned" and so on; changes from election to election. Not: not character, class or psychotype; and not "the people": "the people" as a unit is a construct, the conversation becomes substantive once it is named who exactly — the state is that specification.
+- "apathetic": a voter with a short horizon for whom elections change nothing, and who votes only if brought. Not: not "lazy" or "stupid": his estimate "my vote changes nothing" is accurate today.
+- "the meek": a voter who votes "so that it does not get worse", under fear of losing the little he has. Not: not a coward: fear under dependence is rational.
+- "the burned": those who are so effective that they do not go to vote: they have proved in practice that their time is better spent than on elections where the core cannot be outvoted, and they count one step faster than the authorities; they produce most of the product and the ideas; absent from the literature — nearest: Hirschman's exit, Dalton's "apartisans", the "exhausted majority". Not: not "disappointed idealists", not the defeated and not the despondent — "the best of those who survived" (the architect's move, 23 December 2026); this describes a path, not an inborn quality; and not the layer — they judge by substance, not by the speaker's face.
+- "the deferring" (voluntary exit): one who took the payment not from need: he himself agrees to leave, because he does not take on deciding what he does not understand and trusts those who do — "I do not want to drive the bus or fly the plane not because I am paid to refuse, but because I cannot and trust those who can" (the architect's move, 11 Nov 2026); for him D is a sign of a conscious concession, not a motive. Not: not "apathetic" (that one has no horizon, this one has) and not the needy (that one has no choice); not a coward or an idler; he needs no excuse "we were forced"; a state, not a type: at the next cycle he may stay.
+- "the core": the composition that decides the outcome today: the budget-dependent, mostly older, who are brought. Not to be confused with the elite — the top that passed the selection and the rich attached to it: they live off the budget as beneficiaries, the core as recipients of crumbs; today they vote alike, under the protocol apart — the dependent take B, the elite is left at the polls alone and is visible at its true size for the first time (055e §6). Not: not "the enemy", not "fanatics", not "bad people" — a predictable response to dependence; and not the elite: the core is those at whose expense the elite lives.
+- "the brought-in": those delivered to the election — by fear, by the employer, by a promise, by bus. Not: not "bought": they receive no payment, that is the point.
+- "those who stay": all who chose A at this election — whatever they were before. Not: not "the real people", not "the elite": the composition of one election, different at the next.
+- "the takers": all who chose B at this election. Not: not "sold out", not "excluded": the same rights, the vote in the referendum on the rule remains.
+- "populist": a politician whose support rests on the brought-in and the layer and whose promises address the short horizon. Not: not a term of abuse: a description of the one from whom the protocol takes the free voter.
 
 ========================================================================
 OBJECTIONS ALREADY ANSWERED - TITLES, IN THE OPPONENT'S WORDS

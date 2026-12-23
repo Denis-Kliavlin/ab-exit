@@ -1,7 +1,7 @@
-# AB-EXIT — the core, part 1 of 6
+# AB-EXIT — the core, part 1 of 7
 
 The core of the protocol in parts of about 5 KB, for a reader that receives only the beginning of a page. Read the parts in order.
-Parts: 1 https://docs.ab-exit.com/llms-core-1.txt · 2 https://docs.ab-exit.com/llms-core-2.txt · 3 https://docs.ab-exit.com/llms-core-3.txt · 4 https://docs.ab-exit.com/llms-core-4.txt · 5 https://docs.ab-exit.com/llms-core-5.txt · 6 https://docs.ab-exit.com/llms-core-6.txt
+Parts: 1 https://docs.ab-exit.com/llms-core-1.txt · 2 https://docs.ab-exit.com/llms-core-2.txt · 3 https://docs.ab-exit.com/llms-core-3.txt · 4 https://docs.ab-exit.com/llms-core-4.txt · 5 https://docs.ab-exit.com/llms-core-5.txt · 6 https://docs.ab-exit.com/llms-core-6.txt · 7 https://docs.ab-exit.com/llms-core-7.txt
 In one file: https://docs.ab-exit.com/llms-core.txt . Every chapter as plain text: https://docs.ab-exit.com/raw/en/index.md
 
 WHAT IT IS, IN FIVE LINES
