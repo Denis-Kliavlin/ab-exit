@@ -285,6 +285,8 @@ Short answers for a citizen, a mayor, a finance officer, a donor, a journalist, 
 
 33. [The Double Capitulation of Gemini Pro (a record of a dialogue; the conclusion is the architect's view)](07-manifesto/033-manifesto.md)
 - [33b. Short Manifesto](07-manifesto/033b-short-manifesto.md)
+- [33c. The Language of the Protocol: They Sell, We Do Not Buy](07-manifesto/033c-protocol-language.md)
+- [33d. Images and Analogies: One Picture for One Reader](07-manifesto/033d-images-and-analogies.md)
 34. [The State as a Corporation](07-manifesto/034-state-as-corporation.md)
 - [34b. Corporate Analogies: Shares, LP/GP, Contractual Paternalism](07-manifesto/034b-corporate-analogies.md)
 35. [Route B — the Path to Implementation](07-manifesto/035-route-b.md)

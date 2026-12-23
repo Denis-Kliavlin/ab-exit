@@ -276,6 +276,7 @@ plugins:
             "40ca. Вокизм": "40ca. Wokeism"
             "40cb. Станислав Лем": "40cb. Stanisław Lem"
             "33c. Язык протокола": "33c. The Language of the Protocol"
+            "33d. Образы и аналогии": "33d. Images and Analogies"
             "34b. Корпоративные аналогии": "34b. Corporate Analogies"
             "39b. Идеалисты и цикл популизма": "39b. Idealists and the Populist Cycle"
             "40b. Табло: масса как аудитор": "40b. The Scoreboard: Mass as Auditor"
@@ -512,6 +513,7 @@ nav:
       - "33. Двойная капитуляция Gemini Pro (мнение архитектора)": 07-manifesto/033-manifesto.md
       - "33b. Короткий манифест": 07-manifesto/033b-short-manifesto.md
       - "33c. Язык протокола": 07-manifesto/033c-protocol-language.md
+      - "33d. Образы и аналогии": 07-manifesto/033d-images-and-analogies.md
       - "34. Государство как корпорация": 07-manifesto/034-state-as-corporation.md
       - "34b. Корпоративные аналогии": 07-manifesto/034b-corporate-analogies.md
       - "35. Маршрут B": 07-manifesto/035-route-b.md

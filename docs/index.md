@@ -281,6 +281,7 @@
 33. [Двойная капитуляция Gemini Pro (запись диалога; вывод — мнение архитектора)](07-manifesto/033-manifesto.md)
 - [33b. Короткий манифест](07-manifesto/033b-short-manifesto.md)
 - [33c. Язык протокола: они продают, а не мы покупаем](07-manifesto/033c-protocol-language.md)
+- [33d. Образы и аналогии: одна картинка на одного читателя](07-manifesto/033d-images-and-analogies.md)
 34. [Государство как корпорация](07-manifesto/034-state-as-corporation.md)
 - [34b. Корпоративные аналогии: акции, LP/GP, контрактный патернализм](07-manifesto/034b-corporate-analogies.md)
 35. [Маршрут B — путь имплементации](07-manifesto/035-route-b.md)

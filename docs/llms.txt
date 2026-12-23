@@ -79,5 +79,6 @@ Every chapter is also published as its Markdown source, served as text/plain, wi
 - [Table of contents](https://docs.ab-exit.com/raw/en/index.md)
 - [Inventory of norms and the architect's twelve decisions](https://docs.ab-exit.com/raw/en/08-implementation/048k-charter-inventory.md)
 - [Questions and answers base](https://docs.ab-exit.com/raw/en/qa/index.md)
+- [Images and analogies: one picture for one reader](https://docs.ab-exit.com/raw/en/07-manifesto/033d-images-and-analogies.md): the architect's vivid images grouped by reader, each with the chapter where the calculation stands; an image opens a door, it is not an argument
 - [Changelog](https://docs.ab-exit.com/raw/en/changelog.md)
 - Russian is the site's default language: the same paths without `en/`. The HTML version of any chapter: remove `raw/` and the final `.md`, add `/`.
