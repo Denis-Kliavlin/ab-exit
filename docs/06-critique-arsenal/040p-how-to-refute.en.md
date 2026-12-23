@@ -6,7 +6,7 @@
 
 ---
 
-*How to read. A theory that cannot be refuted is not a theory. Over five Nobel circles (036–036e), eight roles and three clean passes by cold models (040m) nobody produced a logical refutation — "this cannot work because…"; Grok, the most persistent of the testers, ended with "no structural contradiction found, worthy of a pilot" (037b). Every objection that remains is empirical: "I do not know how many will come". So the refutation, if there is one, is in the data, and its conditions must be written before the data exist — otherwise any outcome can be called a victory. Below are ten refuters; for each, what would have to be true, how it is measured, what threshold is recorded in advance, and what does not count as refutation.*
+*How to read. A theory that cannot be refuted is not a theory. Over five Nobel circles (036–036e), eight roles and three clean passes by cold models (040m) nobody produced a logical refutation — "this cannot work because…"; Grok, the most persistent of the testers, ended with "no structural contradiction found, worthy of a pilot" (037b). Every objection that remains is empirical: "I do not know how many will come". So the refutation, if there is one, is in the data, and its conditions must be written before the data exist — otherwise any outcome can be called a victory. Below are eleven refuters; for each, what would have to be true, how it is measured, what threshold is recorded in advance, and what does not count as refutation.*
 
 ## 1. Selection by wallet, not by stake
 

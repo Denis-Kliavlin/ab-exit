@@ -237,7 +237,7 @@ CORE = {
 
 A digest for a reader with room for one request: the rule, the errors readers make most often,
 how to assess the proposal, the twenty statements, the title of every objection already answered
-and the ten conditions under which the protocol counts as refuted. Generated from the
+and the eleven conditions under which the protocol counts as refuted. Generated from the
 authoritative pages; when a chapter of the site disagrees with this file, this file is correct.
 
 Longer versions, all plain text with no navigation:
@@ -267,7 +267,7 @@ Longer versions, all plain text with no navigation:
 
 Выжимка для читателя, у которого место на один запрос: правило, самые частые ошибки чтения,
 как оценивать предложение, двадцать утверждений, заголовок каждого уже разобранного возражения
-и десять условий, при которых протокол считается опровергнутым. Собрано из авторитетных страниц;
+и одиннадцать условий, при которых протокол считается опровергнутым. Собрано из авторитетных страниц;
 если глава сайта расходится с этим файлом, верен этот файл.
 
 Длинные версии, все чистым текстом без меню:
