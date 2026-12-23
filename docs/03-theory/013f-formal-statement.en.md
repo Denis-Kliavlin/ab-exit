@@ -135,6 +135,20 @@ An independent AI reader in the role of a political economist read this chapter 
 
 The referee's conclusion: the uniqueness of the equilibrium and the comparative statics are proved correctly and are elementary; the substantive questions are points 4, 5 and 7.
 
+## 5c. A remark from the DeepSeek audit, December 2026: uncertainty and the weight of a vote
+
+*For the economist who will build the model; for the public this is not an argument.*
+
+A person does not know exactly how many people will take the payment, and compares *D* not with the share of a ballot at a known exit share β but with its expectation. The share 1/(1 − β) is convex in β, so by Jensen's inequality E[1/(1 − β)] > 1/(1 − E[β]): uncertainty raises the expected weight of a vote and shifts the choice towards A. To second order the correction is σ²/(1 − β)², where σ is the spread of expectations about the share of takers.
+
+| Expected share of takers, β | σ = 10 pp | σ = 20 pp |
+|---|---|---|
+| 30 % | +2 % | +8 % |
+| 50 % | +4 % | +16 % |
+| 70 % | +11 % | +44 % |
+
+What follows. Uncertainty works as an additional brake on exit, not as a source of collapse: it acts in the same direction as the negative feedback of theorem 2. It is strongest in the first cycle, when there is no history; as the window proceeds the counter ([048m art. 9](../08-implementation/048m-charter.md)) removes it, and the correction fades. The bottom-right cell is beyond the accuracy of the approximation: only the direction holds there. The remark is the model's; the check and the table are the assistant's. 🟡
+
 ## 6. Weak point
 
 Uniqueness in theorem 2 rests on the threshold depending on β only through the weight of the vote. If people's stakes depend on how many others have left — herding, "everyone is taking it, so will I" — the map stops being monotone, and there may be several equilibria. This is the first thing a referee will check, and the model has no answer to it: a measurement in a pilot is needed. 🟡
