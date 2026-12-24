@@ -54,6 +54,7 @@ The architect (23 December 2026): "I consider such analogies very important, bec
 | A taxi instead of a tram | "Maybe it is simpler to carry these people by taxi, calculate it" | a ruler for any budget spending | [019h §9](../04-electoral-dynamics/019h-lamp-and-taxi-test.md) |
 | Leaving with your own money | "When buying a house I can honestly leave with my money, and at an election I cannot" | exit with one's share makes the relation an honest deal | [011 §11.11](../02-history/011-paradigm-choice.md) |
 | Departments and costs | "The first thing they will do is count the departments and the costs" | a hall that refused the money knows how to count it | [019c §6k](../04-electoral-dynamics/019c-reform-by-subtraction.md) |
+| Who defends and whom power rests on | "All the other classes on which a populist's power rests and which he breeds do not go to defend that power from an invader's attack" | the burden of war is carried by the one power taxes, not by the one it rests on | [028 §56.13](../05-empirical-base/028-korea-miracle.md) |
 | "The burned" | "They count one step faster than the authorities who want to take their taxes… they are the best of those who survived" | the most active do not vote, and not from weakness | [1f §6b](../01-introduction/001f-core-electorate.md) |
 | "Impossible, but possible" | "If an independent referendum is held, and the Dáil sees the support, and an underdog is found — then it is impossible, but possible" | a route where citizens have no right of initiative | [006b §3c](../02-history/006b-predecessors-and-gaps.md) |
 
