@@ -358,6 +358,13 @@
 **Where in detail:** [013f](../03-theory/013f-formal-statement.md), [1d](001d-exact-answers.md), [048f §4f](../08-implementation/048f-double-entry-elections.md), [040m §5l](../06-critique-arsenal/040m-cold-reader-audit.md).
 **What is unknown:** a herd effect around the counter — "everyone is taking it, so will I" — is a different cause of a possible jump; it is tested by the eleventh condition of [040p](../06-critique-arsenal/040p-how-to-refute.md), with a threshold.
 
+## "Puppeteers from abroad are behind this: the West invented it"
+
+**What is true:** anyone may propose the idea, and a foreign country may be the first to adopt it.
+**Answer:** a puppeteer is needed by someone who is led. Here everyone counts their own money and both buttons are lawful; one's own budget pays, not a foreign one; the president is in place and rights increase. The architect's move: "The budget pays, and that is taxes, which means the people pay themselves". Believing that the author is abroad does not mean giving up the payment. And if the neighbours already pay, the accusation becomes an advertisement: each time the authorities call them by name, a person asks how much they give there.
+**In detail:** [057j §8–9](../09-other-countries/057j-belarus-2020-one-slogan.md), [048e §3–3b](../08-implementation/048e-export-of-truth.md), [033d §6](../07-manifesto/033d-images-and-analogies.md).
+**Unknown:** what share would refuse the money only because of the author; the assistant's estimate is 3–7 %.
+
 ## Weak point
 
 The index closes the objections that have already been met; a new objection gets here only after someone has raised it. The answers are short on purpose and lose the caveats that stand in the long chapters; when they disagree the long chapter is right, and when chapters disagree, 1d and the charter. And the three "unknowns" on this page — selection by income, transfer of votes to the candidate, the loan in the US — the index does not close: the first two wait for a pilot and a poll, the third for a lawyer.

@@ -356,6 +356,7 @@ United States is one country case among others, not the frame of the document.*
 - [57g. 🇮🇪 Ireland: a Country of Referendums without an Initiative — "Forbidden, but Possible", D = €695 by the Formula and €2,000 as the Public Figure, Two Underdogs and 213 Thousand Spoiled Ballots](09-other-countries/057g-ireland.md)
 - [57h. 🇷🇸 Serbia, 25 October 2026: an Autocrat Removed without the Protocol — What It Cost, Why It Will Not Repeat, Nine Mechanisms Assembled by Hand; a Proof by Contradiction](09-other-countries/057h-serbia-2026.md)
 - [57i. 🇦🇷 Argentina, November 2026: Three Years of the Chainsaw and a Century of the Pendulum — the Primitive Recipe as a Product of the Hall, Not a Politician's Mistake](09-other-countries/057i-argentina.md)
+- [57j. 🇧🇾 Belarus, August 2020: One Slogan Instead of Storming the Chair — and What If the "Puppeteers" (Poland, the United Kingdom, Czechia) Already Had AB-EXIT](09-other-countries/057j-belarus-2020-one-slogan.md)
 
 ### Chapter 10. Country Case: 🇺🇸 United States
 
